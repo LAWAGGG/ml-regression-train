@@ -1,0 +1,1001 @@
+property_id,kota,luas_tanah_m2,luas_bangunan_m2,jumlah_kamar_tidur,jumlah_kamar_mandi,kapasitas_garasi,usia_bangunan_tahun,jarak_ke_pusat_kota_km,akses_tol,kondisi_bangunan,harga_juta_idr
+PROP-0001,Bekasi,103,62,1,1,1,7,27.5,Tidak,Perlu Renovasi,693.3
+PROP-0002,Bekasi,125,108,1,1,0,7,7.4,Tidak,Baik,1594.1
+PROP-0003,Jakarta Selatan,71,47,1,1,1,4,14.9,Ya,Baik,1691.9
+PROP-0004,Jakarta Selatan,183,134,3,2,3,4,2.2,Ya,Baik,4908.3
+PROP-0005,Bandung,45,47,1,1,0,6,6.5,Tidak,Baik,945.7
+PROP-0006,Depok,106,64,2,2,1,21,30.2,Tidak,Perlu Renovasi,386.9
+PROP-0007,Bandung,174,160,4,3,2,3,19.1,Tidak,Baru/Renovasi Total,3111.7
+PROP-0008,Jakarta Selatan,64,66,1,1,1,1,26.1,Ya,Baru/Renovasi Total,1623.8
+PROP-0009,Depok,129,114,2,1,1,23,16.3,Ya,Baik,1683.9
+PROP-0010,Depok,84,47,1,1,1,18,27.0,Tidak,Perlu Renovasi,447.8
+PROP-0011,Bandung,95,127,2,2,1,1,17.9,Ya,Baru/Renovasi Total,2082.0
+PROP-0012,Jakarta Selatan,161,136,3,3,1,15,1.6,Tidak,Baik,4140.6
+PROP-0013,Tangerang Selatan,119,140,4,4,2,11,28.9,Tidak,Baik,2233.7
+PROP-0014,Tangerang Selatan,49,40,1,1,0,14,6.0,Tidak,Baik,783.1
+PROP-0015,Bandung,74,69,1,1,0,9,15.2,Ya,Baru/Renovasi Total,1230.5
+PROP-0016,Bandung,162,139,2,2,1,22,16.0,Ya,Perlu Renovasi,2048.7
+PROP-0017,Bandung,132,109,3,2,1,25,2.9,Ya,Baru/Renovasi Total,2269.2
+PROP-0018,Bandung,221,125,3,2,1,5,3.1,Tidak,Baik,3090.8
+PROP-0019,Jakarta Selatan,216,181,4,4,2,23,24.8,Ya,Baik,5236.9
+PROP-0020,Jakarta Selatan,96,121,3,2,1,12,10.7,Ya,Baik,2871.9
+PROP-0021,Jakarta Selatan,299,330,7,6,3,29,14.0,Ya,Perlu Renovasi,8208.8
+PROP-0022,Tangerang Selatan,111,74,3,2,1,5,18.7,Ya,Perlu Renovasi,1645.7
+PROP-0023,Bandung,75,77,2,2,0,22,12.9,Tidak,Perlu Renovasi,862.6
+PROP-0024,Bandung,85,107,3,2,1,1,25.1,Tidak,Baik,1545.0
+PROP-0025,Jakarta Selatan,45,50,1,1,1,25,28.5,Ya,Baik,833.7
+PROP-0026,Depok,209,140,4,3,3,13,3.3,Tidak,Baik,2999.1
+PROP-0027,Bandung,208,259,6,6,3,17,20.9,Tidak,Baik,3920.8
+PROP-0028,Depok,73,58,1,1,0,5,11.2,Tidak,Baik,736.3
+PROP-0029,Jakarta Selatan,100,91,2,2,2,24,19.3,Tidak,Baik,2269.5
+PROP-0030,Depok,114,111,3,3,2,29,16.3,Tidak,Baik,1651.1
+PROP-0031,Tangerang Selatan,75,92,3,2,0,18,11.7,Ya,Baik,1641.7
+PROP-0032,Depok,54,70,2,1,0,26,4.4,Tidak,Perlu Renovasi,491.2
+PROP-0033,Tangerang Selatan,101,131,4,4,1,25,18.6,Tidak,Baik,2046.1
+PROP-0034,Jakarta Selatan,97,54,1,1,1,13,4.9,Ya,Baik,2061.3
+PROP-0035,Bandung,94,121,2,1,1,29,6.3,Ya,Baik,1656.6
+PROP-0036,Depok,120,71,2,1,1,12,31.5,Ya,Baru/Renovasi Total,1060.6
+PROP-0037,Depok,195,149,3,3,1,7,11.2,Ya,Baik,2780.4
+PROP-0038,Bandung,97,93,3,2,0,30,19.3,Ya,Baik,1231.2
+PROP-0039,Jakarta Selatan,118,110,3,2,1,4,9.8,Tidak,Baik,3152.4
+PROP-0040,Jakarta Selatan,147,152,4,4,1,12,27.9,Ya,Baik,3759.8
+PROP-0041,Bekasi,137,128,4,3,2,5,10.1,Ya,Perlu Renovasi,1896.6
+PROP-0042,Tangerang Selatan,86,112,4,3,1,21,12.7,Tidak,Baik,1731.8
+PROP-0043,Bekasi,114,85,2,1,0,26,20.1,Tidak,Baik,811.1
+PROP-0044,Tangerang Selatan,137,105,2,2,2,27,28.0,Ya,Baru/Renovasi Total,2124.4
+PROP-0045,Jakarta Selatan,70,90,1,1,1,25,26.4,Ya,Baik,1801.9
+PROP-0046,Depok,182,111,4,4,2,26,9.5,Tidak,Baik,2208.6
+PROP-0047,Jakarta Selatan,195,202,5,4,2,28,26.8,Tidak,Perlu Renovasi,5107.1
+PROP-0048,Bekasi,82,90,3,3,1,18,22.9,Ya,Baik,1159.1
+PROP-0049,Bekasi,119,114,2,1,1,10,31.7,Tidak,Baik,1133.6
+PROP-0050,Bandung,142,157,5,4,2,26,30.0,Tidak,Baik,2100.6
+PROP-0051,Bekasi,88,61,1,1,0,15,17.8,Tidak,Baru/Renovasi Total,697.7
+PROP-0052,Jakarta Selatan,133,164,3,2,0,4,24.4,Ya,Baik,3786.7
+PROP-0053,Bekasi,117,77,2,1,0,11,18.9,Ya,Baik,1358.3
+PROP-0054,Bekasi,61,53,1,1,0,16,19.6,Ya,Baik,387.2
+PROP-0055,Bekasi,132,81,2,1,0,1,4.6,Ya,Baru/Renovasi Total,1801.8
+PROP-0056,Bandung,71,70,2,1,1,9,1.6,Ya,Baru/Renovasi Total,1484.0
+PROP-0057,Depok,160,174,4,4,2,14,3.0,Ya,Baru/Renovasi Total,2732.9
+PROP-0058,Depok,84,109,2,1,1,18,31.0,Tidak,Baik,803.5
+PROP-0059,Depok,103,118,2,1,1,19,5.4,Ya,Baik,1428.7
+PROP-0060,Tangerang Selatan,190,187,4,4,2,28,2.9,Ya,Baik,3574.9
+PROP-0061,Jakarta Selatan,134,174,5,4,1,24,10.9,Tidak,Baru/Renovasi Total,4152.4
+PROP-0062,Depok,71,66,2,2,1,16,19.4,Ya,Baik,965.8
+PROP-0063,Tangerang Selatan,73,73,1,1,0,18,30.4,Ya,Baru/Renovasi Total,1346.9
+PROP-0064,Jakarta Selatan,87,89,2,1,1,18,22.8,Tidak,Baik,2113.8
+PROP-0065,Jakarta Selatan,129,113,3,3,2,12,9.9,Tidak,Baik,3398.2
+PROP-0066,Depok,127,155,5,4,2,30,30.1,Tidak,Perlu Renovasi,1702.1
+PROP-0067,Tangerang Selatan,78,54,2,1,0,12,2.6,Ya,Baik,1457.3
+PROP-0068,Bekasi,69,69,1,1,1,15,31.4,Tidak,Perlu Renovasi,429.0
+PROP-0069,Tangerang Selatan,123,139,5,4,1,21,3.3,Ya,Perlu Renovasi,2458.2
+PROP-0070,Depok,102,130,3,2,0,20,24.5,Tidak,Perlu Renovasi,1241.6
+PROP-0071,Tangerang Selatan,261,328,7,6,2,2,2.9,Ya,Baru/Renovasi Total,6188.3
+PROP-0072,Bekasi,112,107,2,1,1,3,29.9,Tidak,Baik,1185.0
+PROP-0073,Tangerang Selatan,227,242,5,5,3,26,4.8,Ya,Baru/Renovasi Total,4970.3
+PROP-0074,Bandung,69,60,1,1,1,6,3.0,Tidak,Baik,988.9
+PROP-0075,Bandung,59,55,1,1,0,2,28.6,Tidak,Baru/Renovasi Total,671.3
+PROP-0076,Bandung,70,89,3,2,1,8,4.4,Ya,Baik,1672.5
+PROP-0077,Bandung,177,229,6,5,3,7,25.8,Ya,Perlu Renovasi,3436.8
+PROP-0078,Depok,222,281,6,6,2,28,24.3,Tidak,Baik,3414.5
+PROP-0079,Depok,80,53,1,1,0,17,19.8,Ya,Baik,835.7
+PROP-0080,Bekasi,91,112,3,2,2,20,13.0,Ya,Baik,1425.6
+PROP-0081,Bekasi,69,90,2,2,0,13,29.4,Tidak,Baru/Renovasi Total,831.6
+PROP-0082,Bandung,53,44,2,2,1,19,28.1,Tidak,Baik,461.8
+PROP-0083,Bekasi,147,142,3,2,1,27,14.5,Ya,Baik,1749.2
+PROP-0084,Bandung,120,141,3,3,1,28,8.6,Ya,Baru/Renovasi Total,2420.5
+PROP-0085,Tangerang Selatan,110,110,3,3,1,4,9.8,Ya,Baik,2252.4
+PROP-0086,Bandung,63,85,2,1,0,2,8.2,Ya,Perlu Renovasi,1069.2
+PROP-0087,Bekasi,212,194,5,4,1,9,18.0,Ya,Baik,2883.0
+PROP-0088,Bekasi,90,101,3,2,1,30,28.0,Tidak,Baik,864.1
+PROP-0089,Tangerang Selatan,136,161,4,3,1,10,25.1,Tidak,Baik,2666.5
+PROP-0090,Bekasi,61,58,1,1,1,16,25.8,Ya,Baru/Renovasi Total,801.4
+PROP-0091,Bandung,102,126,3,2,1,7,15.2,Tidak,Perlu Renovasi,1620.6
+PROP-0092,Jakarta Selatan,124,122,3,3,2,8,11.3,Ya,Baik,3492.2
+PROP-0093,Depok,125,110,3,3,1,7,24.6,Ya,Baru/Renovasi Total,1712.3
+PROP-0094,Tangerang Selatan,117,74,1,1,1,19,25.7,Ya,Baik,1637.0
+PROP-0095,Bandung,134,116,3,3,0,27,22.7,Ya,Baik,1774.6
+PROP-0096,Depok,70,80,3,3,0,1,2.5,Ya,Baik,1290.7
+PROP-0097,Tangerang Selatan,119,153,3,3,0,3,19.5,Tidak,Baik,2549.6
+PROP-0098,Tangerang Selatan,115,86,2,2,0,29,12.1,Tidak,Baik,1675.4
+PROP-0099,Bekasi,121,101,3,3,1,15,7.5,Tidak,Baru/Renovasi Total,1795.8
+PROP-0100,Jakarta Selatan,113,76,1,1,1,8,22.7,Ya,Perlu Renovasi,2486.1
+PROP-0101,Depok,66,73,1,1,0,25,9.7,Ya,Baik,891.2
+PROP-0102,Bandung,65,86,2,1,1,8,29.3,Tidak,Perlu Renovasi,809.8
+PROP-0103,Bandung,45,48,2,2,1,20,10.6,Ya,Baik,720.1
+PROP-0104,Jakarta Selatan,152,159,4,3,2,4,18.4,Tidak,Baik,4343.6
+PROP-0105,Bandung,153,152,3,2,3,25,26.7,Tidak,Perlu Renovasi,2131.6
+PROP-0106,Bekasi,154,96,3,2,2,2,13.8,Tidak,Baik,1903.8
+PROP-0107,Jakarta Selatan,124,141,3,2,1,13,26.8,Ya,Perlu Renovasi,3170.8
+PROP-0108,Jakarta Selatan,47,48,1,1,0,14,23.6,Tidak,Baik,757.9
+PROP-0109,Jakarta Selatan,73,79,2,2,0,5,29.6,Tidak,Baik,1792.4
+PROP-0110,Bandung,118,150,3,2,2,15,11.4,Tidak,Baik,2260.2
+PROP-0111,Jakarta Selatan,116,137,3,2,1,22,4.7,Tidak,Perlu Renovasi,3179.7
+PROP-0112,Tangerang Selatan,101,119,3,2,2,27,14.6,Ya,Baik,2068.7
+PROP-0113,Bekasi,127,164,3,3,1,30,25.5,Ya,Baik,1534.4
+PROP-0114,Depok,110,148,4,3,0,9,15.2,Tidak,Perlu Renovasi,1727.0
+PROP-0115,Bekasi,115,117,3,2,1,13,9.5,Ya,Baru/Renovasi Total,1930.8
+PROP-0116,Bekasi,85,54,1,1,0,30,2.3,Ya,Baik,1003.0
+PROP-0117,Jakarta Selatan,163,150,4,3,2,11,11.0,Ya,Baik,4470.1
+PROP-0118,Bandung,93,110,2,2,1,8,23.3,Ya,Baik,1738.6
+PROP-0119,Tangerang Selatan,65,37,1,1,1,22,6.0,Tidak,Perlu Renovasi,546.3
+PROP-0120,Depok,81,48,1,1,0,18,11.9,Tidak,Perlu Renovasi,642.3
+PROP-0121,Bekasi,96,58,1,1,1,11,2.1,Ya,Baik,1293.6
+PROP-0122,Jakarta Selatan,164,186,5,5,2,12,23.5,Tidak,Perlu Renovasi,4504.5
+PROP-0123,Bandung,108,103,2,2,1,22,28.4,Tidak,Perlu Renovasi,1075.6
+PROP-0124,Depok,102,86,2,2,1,12,18.8,Tidak,Baik,1225.5
+PROP-0125,Jakarta Selatan,67,43,1,1,1,16,2.3,Ya,Baik,1591.9
+PROP-0126,Bandung,151,172,5,5,1,1,8.1,Tidak,Baik,2654.6
+PROP-0127,Depok,85,69,2,1,1,19,14.9,Tidak,Baik,794.9
+PROP-0128,Bekasi,106,81,3,2,1,22,19.4,Ya,Baik,1299.7
+PROP-0129,Depok,199,213,6,5,2,30,16.6,Tidak,Baik,2837.0
+PROP-0130,Bandung,135,135,3,3,1,8,29.4,Tidak,Baik,2141.3
+PROP-0131,Jakarta Selatan,57,48,1,1,1,30,30.1,Tidak,Baru/Renovasi Total,1137.7
+PROP-0132,Tangerang Selatan,54,57,1,1,1,20,4.8,Tidak,Baik,994.5
+PROP-0133,Depok,107,82,3,2,1,30,5.7,Tidak,Baik,1199.4
+PROP-0134,Jakarta Selatan,68,81,3,2,0,7,12.4,Ya,Perlu Renovasi,2016.6
+PROP-0135,Bekasi,143,105,2,1,2,6,14.3,Tidak,Perlu Renovasi,1525.6
+PROP-0136,Tangerang Selatan,112,76,1,1,0,4,19.4,Ya,Perlu Renovasi,1600.9
+PROP-0137,Tangerang Selatan,117,138,3,3,2,28,25.1,Ya,Baik,2063.3
+PROP-0138,Jakarta Selatan,83,93,2,2,0,18,5.6,Ya,Baik,2332.4
+PROP-0139,Bekasi,221,154,4,3,1,2,26.0,Ya,Perlu Renovasi,2341.0
+PROP-0140,Bandung,343,221,6,6,3,12,20.1,Ya,Baik,5203.3
+PROP-0141,Tangerang Selatan,98,120,3,3,1,5,31.4,Ya,Baik,2097.1
+PROP-0142,Depok,127,149,4,3,1,25,21.4,Ya,Baru/Renovasi Total,2102.0
+PROP-0143,Tangerang Selatan,114,93,2,2,0,10,23.3,Ya,Baik,1882.0
+PROP-0144,Depok,99,107,2,1,0,3,7.5,Tidak,Baru/Renovasi Total,1604.6
+PROP-0145,Jakarta Selatan,79,51,1,1,0,2,25.0,Ya,Baru/Renovasi Total,1870.4
+PROP-0146,Depok,71,68,3,3,1,3,3.9,Ya,Baru/Renovasi Total,1372.0
+PROP-0147,Bekasi,70,40,1,1,0,2,21.5,Tidak,Baik,546.8
+PROP-0148,Bandung,129,111,3,3,1,12,3.2,Ya,Baik,2145.0
+PROP-0149,Tangerang Selatan,89,54,1,1,2,14,5.0,Tidak,Baik,1458.8
+PROP-0150,Bekasi,45,42,1,1,1,11,4.8,Tidak,Baik,633.9
+PROP-0151,Depok,131,116,2,2,1,14,3.1,Ya,Baik,2070.4
+PROP-0152,Bandung,108,98,2,2,1,30,11.3,Tidak,Baik,1553.2
+PROP-0153,Tangerang Selatan,188,110,3,3,2,25,31.8,Tidak,Baik,2594.9
+PROP-0154,Tangerang Selatan,128,107,3,2,1,10,12.1,Ya,Baik,2237.2
+PROP-0155,Bandung,61,70,2,1,1,10,24.7,Tidak,Perlu Renovasi,529.3
+PROP-0156,Jakarta Selatan,45,38,1,1,0,12,5.5,Tidak,Baik,1087.2
+PROP-0157,Jakarta Selatan,82,92,2,1,1,11,15.4,Tidak,Baik,2331.7
+PROP-0158,Jakarta Selatan,86,73,1,1,1,5,7.1,Tidak,Baik,2140.7
+PROP-0159,Bandung,160,142,3,2,2,28,7.4,Ya,Baru/Renovasi Total,2722.5
+PROP-0160,Jakarta Selatan,110,110,2,2,0,22,4.5,Tidak,Baik,2861.4
+PROP-0161,Bandung,173,227,6,6,2,19,14.7,Tidak,Baru/Renovasi Total,3222.1
+PROP-0162,Depok,65,41,2,1,1,18,3.8,Tidak,Perlu Renovasi,616.4
+PROP-0163,Jakarta Selatan,162,93,2,2,2,18,29.2,Ya,Baru/Renovasi Total,3438.4
+PROP-0164,Tangerang Selatan,147,152,4,4,2,26,15.2,Tidak,Baik,2763.0
+PROP-0165,Jakarta Selatan,49,64,2,1,0,2,27.1,Tidak,Baru/Renovasi Total,1372.4
+PROP-0166,Depok,187,251,6,5,1,15,31.4,Tidak,Baik,2897.1
+PROP-0167,Bekasi,114,107,3,3,0,8,22.2,Tidak,Baik,1281.1
+PROP-0168,Depok,129,119,2,2,1,26,29.0,Tidak,Perlu Renovasi,1147.1
+PROP-0169,Jakarta Selatan,78,83,2,1,0,26,5.6,Ya,Baik,1959.8
+PROP-0170,Bekasi,183,182,4,3,2,13,26.8,Tidak,Baik,2384.9
+PROP-0171,Bandung,68,72,2,2,0,29,9.8,Ya,Baik,959.3
+PROP-0172,Bekasi,153,191,4,3,3,27,15.9,Ya,Baik,2215.7
+PROP-0173,Bandung,153,175,4,3,2,30,21.2,Ya,Baru/Renovasi Total,2731.0
+PROP-0174,Jakarta Selatan,74,70,1,1,0,2,29.1,Tidak,Baik,1501.3
+PROP-0175,Bandung,243,223,6,5,1,2,29.3,Tidak,Baik,3831.2
+PROP-0176,Tangerang Selatan,121,128,3,2,1,23,4.3,Ya,Perlu Renovasi,2500.0
+PROP-0177,Jakarta Selatan,143,131,3,3,1,19,12.6,Ya,Baik,3784.8
+PROP-0178,Bandung,60,55,1,1,0,6,25.7,Tidak,Perlu Renovasi,383.9
+PROP-0179,Bandung,256,144,3,3,2,18,22.9,Tidak,Baru/Renovasi Total,3172.8
+PROP-0180,Bekasi,67,46,1,1,1,23,2.3,Ya,Baik,915.8
+PROP-0181,Tangerang Selatan,166,156,3,2,1,2,15.2,Ya,Baik,3088.4
+PROP-0182,Tangerang Selatan,74,89,2,2,1,20,26.8,Tidak,Baik,1079.7
+PROP-0183,Depok,86,66,1,1,1,0,24.0,Tidak,Baik,884.3
+PROP-0184,Bandung,151,146,3,2,1,11,14.1,Ya,Baik,2455.5
+PROP-0185,Jakarta Selatan,166,137,4,4,1,20,23.9,Ya,Baik,4043.0
+PROP-0186,Bandung,66,42,1,1,0,5,18.3,Ya,Perlu Renovasi,629.7
+PROP-0187,Tangerang Selatan,170,224,5,5,3,6,29.3,Ya,Baru/Renovasi Total,3930.1
+PROP-0188,Bekasi,167,206,6,5,2,1,19.4,Tidak,Baik,2606.7
+PROP-0189,Bandung,76,47,1,1,0,17,13.7,Tidak,Baik,991.6
+PROP-0190,Tangerang Selatan,208,234,5,4,2,29,27.8,Tidak,Baik,4039.0
+PROP-0191,Tangerang Selatan,61,51,1,1,0,24,3.0,Tidak,Baik,795.5
+PROP-0192,Bekasi,86,116,3,2,0,14,29.0,Tidak,Perlu Renovasi,770.9
+PROP-0193,Depok,133,105,3,3,2,14,22.7,Ya,Baik,1974.2
+PROP-0194,Bekasi,78,58,1,1,0,9,30.2,Ya,Baik,518.5
+PROP-0195,Depok,122,123,3,2,1,16,9.1,Tidak,Baik,1835.9
+PROP-0196,Jakarta Selatan,121,147,3,2,1,17,22.7,Ya,Baru/Renovasi Total,3655.3
+PROP-0197,Bandung,102,72,2,1,1,17,26.2,Tidak,Perlu Renovasi,885.2
+PROP-0198,Jakarta Selatan,153,171,4,3,3,30,22.9,Ya,Baru/Renovasi Total,4260.6
+PROP-0199,Bandung,100,60,1,1,1,28,7.9,Tidak,Baik,1380.1
+PROP-0200,Tangerang Selatan,121,156,3,2,2,14,9.9,Tidak,Baik,2796.8
+PROP-0201,Bekasi,174,107,3,3,2,25,18.8,Ya,Baik,1906.9
+PROP-0202,Tangerang Selatan,151,193,4,3,3,22,15.1,Tidak,Baik,2972.4
+PROP-0203,Tangerang Selatan,151,142,3,2,2,5,23.9,Ya,Baik,2966.8
+PROP-0204,Tangerang Selatan,69,63,2,1,0,8,13.0,Ya,Baik,1115.4
+PROP-0205,Bekasi,136,181,5,5,1,10,27.7,Tidak,Baik,2009.0
+PROP-0206,Depok,77,103,3,2,0,14,14.7,Ya,Perlu Renovasi,905.0
+PROP-0207,Bandung,66,71,2,1,0,22,2.7,Tidak,Baik,1045.5
+PROP-0208,Tangerang Selatan,107,70,1,1,1,2,2.0,Ya,Baik,2065.7
+PROP-0209,Bekasi,77,74,2,1,0,18,21.2,Tidak,Baru/Renovasi Total,487.4
+PROP-0210,Bekasi,151,147,4,3,2,0,18.0,Tidak,Perlu Renovasi,1833.9
+PROP-0211,Jakarta Selatan,152,146,4,4,3,23,18.1,Ya,Baru/Renovasi Total,4206.3
+PROP-0212,Tangerang Selatan,51,51,1,1,0,16,25.6,Ya,Perlu Renovasi,477.9
+PROP-0213,Depok,79,45,1,1,1,10,13.0,Tidak,Baik,723.0
+PROP-0214,Tangerang Selatan,61,68,1,1,1,29,31.9,Ya,Perlu Renovasi,574.0
+PROP-0215,Tangerang Selatan,91,102,3,2,2,17,30.3,Ya,Baik,1751.5
+PROP-0216,Bekasi,132,85,2,1,1,10,1.9,Tidak,Baru/Renovasi Total,1864.8
+PROP-0217,Jakarta Selatan,100,101,3,3,1,27,28.8,Ya,Baik,2505.9
+PROP-0218,Bekasi,87,87,2,1,1,6,22.3,Tidak,Perlu Renovasi,998.8
+PROP-0219,Bandung,185,203,4,3,1,0,16.8,Tidak,Perlu Renovasi,3051.4
+PROP-0220,Depok,45,36,1,1,0,11,19.3,Ya,Baik,527.6
+PROP-0221,Depok,180,189,4,3,1,3,27.2,Ya,Baru/Renovasi Total,2695.2
+PROP-0222,Jakarta Selatan,88,68,2,1,2,24,30.5,Ya,Baru/Renovasi Total,2330.5
+PROP-0223,Bandung,107,102,1,1,1,7,18.6,Tidak,Baik,1588.3
+PROP-0224,Tangerang Selatan,89,104,2,2,1,14,7.0,Ya,Baik,1992.2
+PROP-0225,Depok,204,227,6,6,1,10,21.0,Ya,Baru/Renovasi Total,3155.9
+PROP-0226,Bandung,67,43,1,1,1,29,3.8,Ya,Baik,986.6
+PROP-0227,Depok,110,113,3,2,0,28,20.9,Ya,Baru/Renovasi Total,1535.6
+PROP-0228,Bekasi,136,180,4,3,1,7,26.2,Tidak,Baik,1977.6
+PROP-0229,Depok,58,39,1,1,1,11,12.3,Ya,Baik,719.7
+PROP-0230,Jakarta Selatan,76,94,2,2,0,2,3.7,Ya,Baik,2458.1
+PROP-0231,Bekasi,104,116,2,2,1,20,22.6,Ya,Baik,1236.6
+PROP-0232,Jakarta Selatan,77,90,2,1,1,30,11.8,Ya,Baik,2087.2
+PROP-0233,Bekasi,79,61,1,1,0,3,9.1,Ya,Perlu Renovasi,1041.0
+PROP-0234,Jakarta Selatan,96,75,1,1,1,26,22.5,Ya,Baik,2023.8
+PROP-0235,Bandung,143,182,5,5,1,11,31.1,Ya,Baik,2866.6
+PROP-0236,Jakarta Selatan,96,80,2,1,1,7,24.2,Tidak,Baik,2204.3
+PROP-0237,Depok,169,101,1,1,2,26,16.5,Ya,Baik,2047.7
+PROP-0238,Depok,74,76,1,1,1,22,19.8,Tidak,Baik,881.3
+PROP-0239,Depok,67,44,1,1,0,29,5.8,Ya,Baik,523.0
+PROP-0240,Tangerang Selatan,238,283,7,6,1,22,26.3,Tidak,Baru/Renovasi Total,4701.5
+PROP-0241,Depok,85,90,1,1,1,9,19.9,Ya,Baik,1095.0
+PROP-0242,Tangerang Selatan,65,81,3,2,0,25,31.0,Tidak,Baik,699.4
+PROP-0243,Tangerang Selatan,55,65,2,2,1,22,31.4,Tidak,Baik,608.5
+PROP-0244,Tangerang Selatan,169,108,3,3,2,0,12.3,Ya,Baik,2954.1
+PROP-0245,Depok,96,82,3,3,1,12,31.7,Ya,Baru/Renovasi Total,1324.4
+PROP-0246,Tangerang Selatan,99,116,3,3,1,30,30.7,Tidak,Baik,1555.8
+PROP-0247,Bandung,103,91,2,1,1,6,21.0,Tidak,Baik,1480.3
+PROP-0248,Depok,165,219,6,6,2,19,11.7,Ya,Baik,3058.8
+PROP-0249,Jakarta Selatan,102,116,3,3,1,27,24.5,Ya,Perlu Renovasi,2621.8
+PROP-0250,Depok,281,158,3,2,1,2,9.8,Ya,Perlu Renovasi,3620.8
+PROP-0251,Bandung,116,145,4,3,1,28,20.7,Ya,Baik,2029.3
+PROP-0252,Jakarta Selatan,168,106,2,1,2,15,2.2,Ya,Baik,3735.0
+PROP-0253,Bekasi,152,101,3,2,3,11,20.7,Ya,Baik,1841.7
+PROP-0254,Depok,108,123,3,3,2,28,30.5,Ya,Baik,1644.9
+PROP-0255,Jakarta Selatan,87,108,2,1,1,30,8.7,Ya,Perlu Renovasi,2458.2
+PROP-0256,Bekasi,126,123,3,3,1,4,25.2,Tidak,Baik,1666.7
+PROP-0257,Tangerang Selatan,135,105,3,3,2,17,10.4,Tidak,Baik,2297.3
+PROP-0258,Tangerang Selatan,87,72,1,1,1,7,23.1,Ya,Baik,1521.3
+PROP-0259,Bandung,118,97,2,2,1,11,22.8,Tidak,Baik,1753.3
+PROP-0260,Depok,180,146,4,4,1,27,7.1,Ya,Baru/Renovasi Total,2564.2
+PROP-0261,Bandung,252,188,4,4,1,24,19.7,Ya,Baik,3634.8
+PROP-0262,Depok,155,161,4,3,2,20,27.7,Tidak,Baik,2092.5
+PROP-0263,Bekasi,232,295,7,6,2,2,13.2,Tidak,Perlu Renovasi,3674.4
+PROP-0264,Bandung,85,68,2,1,1,15,23.2,Tidak,Baru/Renovasi Total,822.8
+PROP-0265,Jakarta Selatan,146,102,3,2,2,9,22.1,Ya,Baik,3432.5
+PROP-0266,Bekasi,188,230,5,5,3,22,9.4,Ya,Baik,2717.1
+PROP-0267,Depok,77,88,2,2,1,16,29.5,Tidak,Baru/Renovasi Total,925.4
+PROP-0268,Jakarta Selatan,91,118,3,3,1,9,18.7,Ya,Baik,2989.9
+PROP-0269,Depok,220,150,4,4,2,2,12.3,Ya,Baik,2963.9
+PROP-0270,Jakarta Selatan,74,49,1,1,0,24,6.5,Tidak,Baik,1467.3
+PROP-0271,Bekasi,64,63,1,1,0,1,15.9,Ya,Baru/Renovasi Total,1062.2
+PROP-0272,Depok,203,211,4,4,3,26,23.8,Ya,Baik,3037.8
+PROP-0273,Bandung,177,165,4,4,2,13,20.5,Ya,Baru/Renovasi Total,3170.9
+PROP-0274,Jakarta Selatan,131,135,3,3,1,8,23.7,Ya,Baik,3555.1
+PROP-0275,Depok,108,75,2,2,1,26,25.6,Ya,Baru/Renovasi Total,1281.1
+PROP-0276,Jakarta Selatan,92,86,2,2,2,16,15.0,Ya,Baik,2474.3
+PROP-0277,Depok,123,132,3,2,0,3,17.4,Ya,Baik,1822.4
+PROP-0278,Bekasi,207,186,4,4,3,27,31.6,Tidak,Baik,2105.7
+PROP-0279,Bekasi,121,132,3,2,1,25,31.0,Ya,Baik,1270.0
+PROP-0280,Bekasi,262,239,6,6,1,28,14.2,Tidak,Baik,3474.9
+PROP-0281,Bandung,77,63,1,1,0,21,22.4,Ya,Baik,1179.4
+PROP-0282,Jakarta Selatan,109,86,2,1,1,14,9.7,Ya,Perlu Renovasi,2555.7
+PROP-0283,Tangerang Selatan,95,83,2,1,1,12,6.2,Ya,Baik,1991.0
+PROP-0284,Bekasi,71,40,1,1,0,22,24.9,Ya,Baru/Renovasi Total,545.1
+PROP-0285,Depok,103,112,3,2,1,30,14.8,Ya,Perlu Renovasi,1299.6
+PROP-0286,Jakarta Selatan,130,159,4,4,1,30,6.9,Ya,Baik,3807.7
+PROP-0287,Depok,136,113,3,3,1,18,24.6,Tidak,Baik,1682.9
+PROP-0288,Tangerang Selatan,262,154,4,3,2,8,29.4,Ya,Baru/Renovasi Total,4132.1
+PROP-0289,Tangerang Selatan,132,177,5,4,1,3,30.0,Tidak,Baru/Renovasi Total,2769.6
+PROP-0290,Bekasi,174,132,3,3,3,20,19.7,Tidak,Baru/Renovasi Total,2073.4
+PROP-0291,Tangerang Selatan,113,74,2,2,1,7,16.1,Ya,Baik,1956.2
+PROP-0292,Jakarta Selatan,215,182,5,4,2,30,5.8,Tidak,Baru/Renovasi Total,5596.9
+PROP-0293,Jakarta Selatan,287,327,7,6,2,27,25.7,Tidak,Baik,8026.2
+PROP-0294,Bandung,136,107,3,3,0,14,30.3,Tidak,Baik,1612.1
+PROP-0295,Bandung,74,75,2,1,0,13,28.6,Ya,Baru/Renovasi Total,931.8
+PROP-0296,Bekasi,88,78,2,1,0,2,24.4,Tidak,Baik,857.7
+PROP-0297,Tangerang Selatan,123,79,2,2,1,23,1.6,Tidak,Baru/Renovasi Total,2041.6
+PROP-0298,Bandung,132,107,3,2,1,29,13.9,Tidak,Baik,1869.6
+PROP-0299,Bekasi,145,164,4,3,1,29,14.0,Ya,Baik,1852.8
+PROP-0300,Bandung,132,137,3,3,2,26,28.8,Tidak,Baik,1952.1
+PROP-0301,Bekasi,110,71,2,1,1,16,3.5,Tidak,Baik,1167.9
+PROP-0302,Tangerang Selatan,85,58,2,1,1,7,17.7,Tidak,Perlu Renovasi,1035.8
+PROP-0303,Depok,129,137,4,4,1,13,5.7,Ya,Perlu Renovasi,2117.4
+PROP-0304,Jakarta Selatan,231,277,7,6,2,12,21.7,Tidak,Baru/Renovasi Total,6659.6
+PROP-0305,Tangerang Selatan,165,137,4,3,3,14,25.7,Ya,Baru/Renovasi Total,2882.5
+PROP-0306,Bekasi,136,140,4,3,1,10,21.1,Ya,Perlu Renovasi,1702.2
+PROP-0307,Bandung,166,114,3,3,2,26,25.7,Tidak,Baik,2083.1
+PROP-0308,Bekasi,95,76,1,1,1,14,20.0,Tidak,Baik,689.2
+PROP-0309,Depok,90,51,2,1,1,11,7.3,Tidak,Baik,990.2
+PROP-0310,Jakarta Selatan,82,95,2,1,1,25,13.2,Tidak,Baik,2246.8
+PROP-0311,Jakarta Selatan,105,91,2,1,1,23,30.7,Ya,Baik,2212.1
+PROP-0312,Tangerang Selatan,93,112,2,2,1,21,10.3,Tidak,Baik,1891.4
+PROP-0313,Depok,178,199,5,5,2,20,3.4,Ya,Baru/Renovasi Total,3028.3
+PROP-0314,Depok,91,110,2,1,2,8,13.2,Tidak,Baik,1179.9
+PROP-0315,Jakarta Selatan,80,62,1,1,1,21,12.7,Tidak,Baik,1820.1
+PROP-0316,Bandung,239,167,4,3,2,14,15.8,Ya,Baik,3632.8
+PROP-0317,Tangerang Selatan,92,122,3,3,1,0,18.6,Ya,Baik,1913.6
+PROP-0318,Bandung,117,131,3,3,2,11,31.8,Ya,Baik,1847.9
+PROP-0319,Depok,132,161,4,3,0,5,24.6,Ya,Baik,2295.3
+PROP-0320,Jakarta Selatan,70,39,1,1,1,0,2.6,Ya,Baik,1850.7
+PROP-0321,Bekasi,180,150,3,2,1,21,23.2,Ya,Baik,2222.7
+PROP-0322,Bekasi,142,162,4,3,1,18,26.6,Tidak,Baik,1619.5
+PROP-0323,Depok,205,126,3,3,1,21,28.8,Tidak,Baik,2288.0
+PROP-0324,Depok,84,84,2,2,1,12,14.4,Ya,Baru/Renovasi Total,1183.3
+PROP-0325,Jakarta Selatan,114,102,2,1,1,5,11.1,Tidak,Baik,2767.6
+PROP-0326,Bekasi,112,63,2,2,1,16,27.1,Ya,Baik,1109.0
+PROP-0327,Bandung,122,90,2,1,2,12,25.2,Ya,Baik,1547.7
+PROP-0328,Jakarta Selatan,61,47,2,1,1,8,17.8,Ya,Baik,1660.2
+PROP-0329,Tangerang Selatan,115,74,2,2,1,7,5.1,Tidak,Perlu Renovasi,1584.0
+PROP-0330,Bandung,62,65,1,1,0,30,21.4,Ya,Baik,593.3
+PROP-0331,Tangerang Selatan,127,94,2,2,1,14,3.5,Ya,Perlu Renovasi,2252.4
+PROP-0332,Bekasi,47,36,1,1,0,17,4.6,Ya,Baik,497.5
+PROP-0333,Depok,52,66,3,3,0,1,11.6,Tidak,Baik,959.7
+PROP-0334,Depok,153,141,3,3,3,20,12.8,Tidak,Baru/Renovasi Total,2091.9
+PROP-0335,Tangerang Selatan,88,76,2,1,1,30,15.6,Ya,Baik,1353.4
+PROP-0336,Tangerang Selatan,74,84,1,1,0,25,11.8,Ya,Baik,1405.9
+PROP-0337,Jakarta Selatan,183,234,6,5,2,1,2.5,Tidak,Baik,5805.7
+PROP-0338,Bekasi,125,71,3,2,1,10,6.3,Ya,Baik,1672.0
+PROP-0339,Bekasi,156,142,3,2,1,0,5.0,Ya,Perlu Renovasi,2096.7
+PROP-0340,Bekasi,103,107,2,2,1,17,14.7,Ya,Baik,1367.9
+PROP-0341,Bekasi,321,258,6,5,3,20,8.0,Tidak,Perlu Renovasi,3814.5
+PROP-0342,Tangerang Selatan,86,100,1,1,1,26,10.5,Tidak,Perlu Renovasi,1229.9
+PROP-0343,Jakarta Selatan,221,293,7,6,2,30,15.9,Ya,Perlu Renovasi,6622.0
+PROP-0344,Bekasi,107,140,4,3,1,25,8.7,Ya,Baik,1597.9
+PROP-0345,Depok,57,43,1,1,0,29,9.0,Tidak,Baru/Renovasi Total,760.1
+PROP-0346,Tangerang Selatan,133,97,2,2,1,6,26.9,Ya,Baik,2257.4
+PROP-0347,Jakarta Selatan,125,164,4,3,0,20,18.2,Tidak,Baik,3686.1
+PROP-0348,Jakarta Selatan,72,66,2,2,0,16,27.6,Ya,Baru/Renovasi Total,1671.8
+PROP-0349,Tangerang Selatan,76,54,1,1,1,15,17.2,Tidak,Baik,920.7
+PROP-0350,Bekasi,109,122,3,3,1,6,29.2,Ya,Baik,1316.1
+PROP-0351,Bandung,126,98,4,3,0,21,9.3,Tidak,Baru/Renovasi Total,1924.2
+PROP-0352,Bandung,45,36,1,1,1,6,20.3,Ya,Baru/Renovasi Total,779.0
+PROP-0353,Bandung,168,211,5,4,2,1,16.8,Ya,Perlu Renovasi,3280.6
+PROP-0354,Bandung,90,61,2,1,1,4,29.5,Ya,Baik,1170.4
+PROP-0355,Depok,65,39,1,1,1,13,14.3,Tidak,Baik,668.5
+PROP-0356,Jakarta Selatan,160,122,3,2,2,7,27.6,Ya,Baik,3959.8
+PROP-0357,Bekasi,109,113,3,2,1,28,18.7,Ya,Baik,1274.5
+PROP-0358,Jakarta Selatan,179,116,3,2,1,11,23.1,Tidak,Baru/Renovasi Total,4199.2
+PROP-0359,Tangerang Selatan,131,121,3,2,1,6,28.6,Tidak,Perlu Renovasi,1897.4
+PROP-0360,Tangerang Selatan,110,116,3,2,1,5,31.9,Tidak,Perlu Renovasi,1776.7
+PROP-0361,Depok,103,127,3,2,2,12,23.8,Ya,Perlu Renovasi,1434.5
+PROP-0362,Tangerang Selatan,133,98,2,1,2,21,11.1,Ya,Baik,2265.7
+PROP-0363,Jakarta Selatan,93,112,2,2,2,11,10.6,Tidak,Perlu Renovasi,2490.0
+PROP-0364,Depok,78,58,1,1,1,16,10.9,Ya,Baru/Renovasi Total,1257.7
+PROP-0365,Bandung,140,153,4,4,2,15,4.5,Tidak,Baik,2481.4
+PROP-0366,Depok,104,93,3,3,1,0,3.1,Ya,Perlu Renovasi,1763.7
+PROP-0367,Bandung,111,71,2,1,1,6,19.2,Ya,Baik,1737.7
+PROP-0368,Jakarta Selatan,170,191,4,3,1,2,26.2,Ya,Baru/Renovasi Total,5057.4
+PROP-0369,Jakarta Selatan,105,76,2,1,2,5,2.6,Ya,Baru/Renovasi Total,2871.4
+PROP-0370,Depok,111,77,2,1,1,27,18.8,Ya,Baik,1105.7
+PROP-0371,Depok,86,72,3,2,1,20,12.8,Ya,Perlu Renovasi,748.9
+PROP-0372,Bekasi,131,141,3,3,0,2,28.7,Tidak,Baru/Renovasi Total,1787.7
+PROP-0373,Bekasi,126,93,3,2,1,21,5.9,Ya,Baik,1450.3
+PROP-0374,Bekasi,158,110,2,2,2,2,18.7,Ya,Baik,1805.6
+PROP-0375,Bandung,87,49,1,1,1,7,31.1,Ya,Baru/Renovasi Total,1154.0
+PROP-0376,Tangerang Selatan,92,85,2,1,1,13,12.0,Tidak,Baru/Renovasi Total,1663.6
+PROP-0377,Jakarta Selatan,151,135,3,3,3,30,24.1,Ya,Baru/Renovasi Total,3876.6
+PROP-0378,Depok,122,90,2,2,0,22,28.4,Ya,Perlu Renovasi,1143.7
+PROP-0379,Jakarta Selatan,77,46,1,1,0,8,7.2,Tidak,Baik,1849.2
+PROP-0380,Tangerang Selatan,185,165,4,4,2,4,31.8,Ya,Baru/Renovasi Total,3474.8
+PROP-0381,Jakarta Selatan,56,66,2,2,1,27,26.2,Tidak,Baik,1123.4
+PROP-0382,Tangerang Selatan,150,168,4,4,1,14,5.7,Tidak,Perlu Renovasi,2884.8
+PROP-0383,Jakarta Selatan,66,82,2,2,0,16,11.0,Tidak,Baik,1743.0
+PROP-0384,Jakarta Selatan,234,130,3,3,2,26,20.6,Ya,Perlu Renovasi,5075.9
+PROP-0385,Bekasi,59,78,2,1,0,9,28.5,Ya,Baik,736.5
+PROP-0386,Depok,174,143,3,3,1,30,7.4,Ya,Baru/Renovasi Total,2527.2
+PROP-0387,Bekasi,106,142,3,2,1,26,23.8,Ya,Baik,1571.0
+PROP-0388,Bekasi,95,71,3,3,1,7,9.8,Ya,Baik,1192.5
+PROP-0389,Jakarta Selatan,118,109,3,2,0,17,26.1,Tidak,Baik,2592.7
+PROP-0390,Tangerang Selatan,142,118,3,2,1,5,22.3,Ya,Baru/Renovasi Total,2637.8
+PROP-0391,Jakarta Selatan,77,64,2,1,1,16,17.4,Ya,Baik,1683.5
+PROP-0392,Bandung,79,97,2,1,0,21,21.3,Ya,Baik,1186.8
+PROP-0393,Bekasi,143,164,5,4,1,3,28.2,Tidak,Baik,1678.9
+PROP-0394,Jakarta Selatan,56,75,2,2,0,20,13.3,Ya,Baik,1472.4
+PROP-0395,Tangerang Selatan,87,91,3,2,1,14,25.0,Ya,Baik,1708.6
+PROP-0396,Bandung,371,342,7,6,1,9,6.3,Tidak,Baik,6339.8
+PROP-0397,Depok,75,47,1,1,1,22,22.9,Tidak,Baru/Renovasi Total,875.0
+PROP-0398,Bekasi,174,234,6,6,3,12,24.4,Ya,Perlu Renovasi,2621.1
+PROP-0399,Tangerang Selatan,87,86,1,1,2,21,15.0,Ya,Perlu Renovasi,1361.7
+PROP-0400,Jakarta Selatan,135,150,4,3,0,0,25.7,Ya,Baik,3869.4
+PROP-0401,Bekasi,143,125,2,2,2,24,18.5,Tidak,Baik,1984.9
+PROP-0402,Bekasi,173,171,4,4,2,21,30.1,Tidak,Baik,2133.7
+PROP-0403,Bekasi,101,132,2,1,1,21,4.9,Ya,Baru/Renovasi Total,1608.8
+PROP-0404,Depok,244,167,5,4,2,8,5.5,Tidak,Perlu Renovasi,3180.3
+PROP-0405,Depok,87,68,1,1,1,27,27.2,Ya,Perlu Renovasi,632.1
+PROP-0406,Bekasi,121,81,2,2,1,25,27.2,Tidak,Perlu Renovasi,881.5
+PROP-0407,Tangerang Selatan,121,143,4,3,1,4,15.9,Ya,Baru/Renovasi Total,2978.8
+PROP-0408,Tangerang Selatan,70,42,2,1,0,10,30.9,Ya,Perlu Renovasi,755.0
+PROP-0409,Bandung,98,60,2,1,1,30,22.2,Tidak,Baik,920.5
+PROP-0410,Tangerang Selatan,117,92,2,1,1,21,31.5,Ya,Baik,1922.6
+PROP-0411,Depok,92,88,3,3,1,21,17.7,Tidak,Baik,943.6
+PROP-0412,Bekasi,292,256,7,6,2,22,7.6,Ya,Perlu Renovasi,3790.7
+PROP-0413,Bandung,79,46,1,1,1,24,15.1,Ya,Baik,1029.0
+PROP-0414,Tangerang Selatan,176,232,6,5,1,20,31.4,Tidak,Baik,3445.3
+PROP-0415,Tangerang Selatan,155,203,5,4,3,20,12.8,Ya,Baru/Renovasi Total,3613.5
+PROP-0416,Bandung,109,84,2,1,1,3,30.7,Ya,Baru/Renovasi Total,1556.9
+PROP-0417,Bekasi,78,89,3,2,1,25,25.8,Ya,Baik,864.3
+PROP-0418,Bekasi,81,82,3,3,1,19,15.0,Tidak,Baru/Renovasi Total,976.7
+PROP-0419,Depok,89,66,1,1,1,15,18.0,Tidak,Perlu Renovasi,740.7
+PROP-0420,Tangerang Selatan,54,41,1,1,1,27,20.0,Ya,Baru/Renovasi Total,741.1
+PROP-0421,Depok,74,70,2,2,1,23,21.8,Ya,Baik,1003.6
+PROP-0422,Bandung,61,54,1,1,0,28,3.8,Ya,Baik,933.4
+PROP-0423,Bandung,188,147,4,3,1,17,30.0,Ya,Perlu Renovasi,2617.9
+PROP-0424,Jakarta Selatan,141,169,4,4,0,25,19.7,Tidak,Baik,3889.7
+PROP-0425,Tangerang Selatan,151,141,3,3,2,7,29.9,Tidak,Perlu Renovasi,2352.8
+PROP-0426,Depok,139,149,3,3,0,1,20.8,Ya,Baik,2159.8
+PROP-0427,Bandung,118,83,3,2,2,30,14.6,Ya,Baik,1665.2
+PROP-0428,Bekasi,197,192,4,3,3,16,18.8,Tidak,Baik,2264.9
+PROP-0429,Tangerang Selatan,86,69,1,1,1,9,26.8,Ya,Baik,1309.8
+PROP-0430,Jakarta Selatan,115,112,2,1,1,12,11.4,Tidak,Baik,3075.1
+PROP-0431,Depok,148,174,4,3,2,14,30.7,Ya,Baik,2118.1
+PROP-0432,Jakarta Selatan,65,76,3,3,1,8,15.7,Tidak,Perlu Renovasi,1752.1
+PROP-0433,Bandung,379,316,7,6,2,26,30.7,Tidak,Perlu Renovasi,5588.7
+PROP-0434,Bekasi,111,123,4,4,1,7,28.4,Tidak,Baik,1322.9
+PROP-0435,Depok,116,151,4,3,2,5,24.9,Tidak,Baru/Renovasi Total,2021.1
+PROP-0436,Tangerang Selatan,182,191,5,5,3,3,15.8,Ya,Baik,3766.6
+PROP-0437,Bandung,159,106,2,2,2,17,19.4,Ya,Baik,2250.1
+PROP-0438,Tangerang Selatan,112,123,3,2,0,23,27.1,Tidak,Baru/Renovasi Total,1914.9
+PROP-0439,Tangerang Selatan,116,74,1,1,1,2,18.1,Ya,Baru/Renovasi Total,2061.7
+PROP-0440,Bandung,60,75,2,1,0,25,24.0,Tidak,Baik,849.4
+PROP-0441,Bekasi,88,85,2,2,1,3,25.6,Tidak,Baik,908.8
+PROP-0442,Bandung,135,116,3,2,1,20,17.1,Ya,Baru/Renovasi Total,2305.6
+PROP-0443,Jakarta Selatan,131,78,3,2,0,12,17.9,Tidak,Baru/Renovasi Total,2869.2
+PROP-0444,Jakarta Selatan,179,153,3,3,2,19,7.5,Tidak,Baik,4504.3
+PROP-0445,Jakarta Selatan,105,134,3,2,1,10,9.0,Ya,Baik,3269.7
+PROP-0446,Tangerang Selatan,63,36,1,1,0,7,29.1,Ya,Baik,534.8
+PROP-0447,Bekasi,168,156,4,4,1,24,27.1,Tidak,Baik,1921.2
+PROP-0448,Tangerang Selatan,195,253,6,6,2,13,1.8,Tidak,Baru/Renovasi Total,4599.3
+PROP-0449,Bekasi,157,136,3,2,3,13,28.0,Tidak,Baik,1797.5
+PROP-0450,Tangerang Selatan,103,92,2,2,1,15,2.3,Tidak,Baik,2066.5
+PROP-0451,Tangerang Selatan,167,169,4,3,1,13,15.5,Ya,Baik,3461.7
+PROP-0452,Bandung,433,399,7,6,1,0,3.6,Tidak,Baru/Renovasi Total,7714.0
+PROP-0453,Tangerang Selatan,115,79,2,1,1,1,31.0,Ya,Baik,1740.8
+PROP-0454,Tangerang Selatan,65,37,2,1,1,27,31.2,Ya,Baik,593.8
+PROP-0455,Tangerang Selatan,87,90,2,1,1,19,20.1,Ya,Perlu Renovasi,1237.7
+PROP-0456,Jakarta Selatan,141,181,5,5,1,0,13.5,Ya,Baik,4551.7
+PROP-0457,Depok,58,37,1,1,0,10,17.1,Ya,Perlu Renovasi,444.0
+PROP-0458,Tangerang Selatan,118,85,1,1,1,5,24.8,Ya,Baik,1918.9
+PROP-0459,Bekasi,128,108,2,2,0,14,8.3,Ya,Baik,1509.5
+PROP-0460,Bekasi,203,243,6,6,3,11,15.0,Ya,Baik,3169.1
+PROP-0461,Depok,186,142,3,2,2,4,24.0,Tidak,Baru/Renovasi Total,2269.0
+PROP-0462,Jakarta Selatan,155,195,4,4,1,28,13.6,Ya,Perlu Renovasi,4356.7
+PROP-0463,Depok,46,36,1,1,1,22,2.5,Ya,Baik,737.3
+PROP-0464,Jakarta Selatan,159,207,5,5,3,11,17.0,Tidak,Perlu Renovasi,4609.9
+PROP-0465,Depok,146,146,4,3,1,21,24.0,Ya,Perlu Renovasi,2045.0
+PROP-0466,Bekasi,122,131,3,2,2,13,31.3,Ya,Perlu Renovasi,1475.6
+PROP-0467,Jakarta Selatan,55,46,1,1,0,13,2.6,Tidak,Baik,1387.7
+PROP-0468,Bekasi,81,95,2,1,1,18,18.0,Ya,Baik,1217.3
+PROP-0469,Bandung,69,47,2,1,0,4,15.2,Ya,Baru/Renovasi Total,1144.3
+PROP-0470,Bekasi,49,36,1,1,0,2,8.9,Tidak,Perlu Renovasi,281.4
+PROP-0471,Tangerang Selatan,110,95,2,1,1,24,21.0,Tidak,Baik,1622.7
+PROP-0472,Depok,80,99,3,3,1,17,6.5,Tidak,Baru/Renovasi Total,1185.0
+PROP-0473,Bandung,314,362,7,6,2,5,10.2,Ya,Perlu Renovasi,5998.0
+PROP-0474,Tangerang Selatan,103,99,2,2,1,8,25.3,Tidak,Baik,1639.0
+PROP-0475,Bandung,184,185,4,3,1,25,15.5,Tidak,Baik,2837.5
+PROP-0476,Jakarta Selatan,59,39,1,1,0,6,31.8,Ya,Baik,1021.2
+PROP-0477,Jakarta Selatan,89,109,2,1,1,20,13.3,Ya,Baik,2580.5
+PROP-0478,Bekasi,114,134,2,2,1,17,15.6,Tidak,Baik,1465.3
+PROP-0479,Bekasi,76,82,3,2,0,1,10.7,Ya,Baik,1200.2
+PROP-0480,Bekasi,93,86,2,1,2,19,8.7,Ya,Baik,1237.4
+PROP-0481,Bandung,101,133,4,4,0,9,29.6,Ya,Perlu Renovasi,1691.6
+PROP-0482,Jakarta Selatan,100,125,3,3,1,11,24.3,Ya,Baru/Renovasi Total,2909.7
+PROP-0483,Tangerang Selatan,231,246,6,6,2,1,11.7,Ya,Baik,4909.0
+PROP-0484,Bandung,128,108,2,1,2,27,22.9,Ya,Baik,1746.0
+PROP-0485,Jakarta Selatan,133,139,3,2,1,12,31.0,Ya,Baru/Renovasi Total,3378.0
+PROP-0486,Bekasi,136,137,4,4,0,28,3.8,Tidak,Baik,1625.8
+PROP-0487,Depok,140,121,3,3,1,7,9.6,Ya,Perlu Renovasi,1824.3
+PROP-0488,Jakarta Selatan,106,84,2,1,1,25,7.6,Ya,Baik,2791.9
+PROP-0489,Tangerang Selatan,97,85,2,1,2,22,28.0,Tidak,Baru/Renovasi Total,1550.3
+PROP-0490,Depok,118,119,3,2,1,6,7.0,Tidak,Baik,1838.3
+PROP-0491,Bandung,175,156,3,2,2,2,10.9,Ya,Baru/Renovasi Total,3107.9
+PROP-0492,Bekasi,173,132,3,3,3,22,18.1,Ya,Perlu Renovasi,1831.9
+PROP-0493,Depok,100,116,3,2,1,7,20.4,Tidak,Baik,1295.2
+PROP-0494,Depok,149,145,4,4,1,20,26.1,Tidak,Baik,1835.9
+PROP-0495,Tangerang Selatan,102,62,2,1,2,0,13.9,Ya,Baik,1937.3
+PROP-0496,Jakarta Selatan,111,94,2,2,0,14,17.8,Ya,Baik,2553.3
+PROP-0497,Tangerang Selatan,91,114,2,1,2,0,30.9,Tidak,Baru/Renovasi Total,1761.4
+PROP-0498,Jakarta Selatan,102,118,3,3,0,11,10.6,Ya,Perlu Renovasi,2960.7
+PROP-0499,Jakarta Selatan,188,152,3,2,1,10,9.1,Tidak,Perlu Renovasi,4638.2
+PROP-0500,Tangerang Selatan,114,148,3,3,1,15,23.2,Tidak,Baru/Renovasi Total,2248.8
+PROP-0501,Tangerang Selatan,116,71,2,2,0,29,25.0,Ya,Baik,1638.2
+PROP-0502,Jakarta Selatan,62,82,2,1,1,3,14.2,Ya,Baru/Renovasi Total,2071.0
+PROP-0503,Depok,97,72,2,2,1,1,8.0,Tidak,Baik,1186.5
+PROP-0504,Depok,100,56,1,1,1,22,25.3,Tidak,Perlu Renovasi,773.8
+PROP-0505,Jakarta Selatan,79,71,1,1,0,28,22.0,Tidak,Baru/Renovasi Total,1718.7
+PROP-0506,Bandung,111,93,2,1,1,2,28.2,Tidak,Baru/Renovasi Total,1619.2
+PROP-0507,Jakarta Selatan,93,91,1,1,1,27,27.3,Ya,Baik,2148.5
+PROP-0508,Bandung,114,135,4,3,1,3,7.8,Tidak,Perlu Renovasi,1917.8
+PROP-0509,Jakarta Selatan,115,141,3,2,0,24,26.9,Ya,Baik,3068.6
+PROP-0510,Bandung,75,65,1,1,0,17,6.8,Tidak,Perlu Renovasi,1037.3
+PROP-0511,Jakarta Selatan,94,84,2,2,1,11,27.8,Ya,Baru/Renovasi Total,2606.0
+PROP-0512,Bekasi,113,76,2,2,1,23,25.0,Tidak,Baik,790.1
+PROP-0513,Tangerang Selatan,177,104,3,2,1,0,18.9,Tidak,Baru/Renovasi Total,2832.8
+PROP-0514,Bekasi,122,130,3,3,1,2,21.1,Tidak,Baik,1601.7
+PROP-0515,Tangerang Selatan,84,51,1,1,1,3,4.7,Tidak,Baik,1399.0
+PROP-0516,Jakarta Selatan,129,147,4,4,0,29,2.7,Ya,Baru/Renovasi Total,3777.3
+PROP-0517,Bekasi,218,214,5,5,2,5,11.6,Ya,Perlu Renovasi,3098.6
+PROP-0518,Jakarta Selatan,159,113,3,2,1,16,26.6,Ya,Baru/Renovasi Total,3839.1
+PROP-0519,Bandung,137,134,4,3,1,29,15.7,Tidak,Perlu Renovasi,1996.3
+PROP-0520,Jakarta Selatan,147,102,2,1,2,7,8.3,Ya,Baik,3729.1
+PROP-0521,Depok,196,177,5,4,2,17,27.0,Ya,Baik,2708.6
+PROP-0522,Bekasi,169,201,4,4,1,15,8.5,Tidak,Baru/Renovasi Total,2720.5
+PROP-0523,Tangerang Selatan,138,127,3,3,1,20,26.4,Tidak,Perlu Renovasi,2104.2
+PROP-0524,Jakarta Selatan,169,113,2,2,2,5,15.3,Tidak,Baik,3723.9
+PROP-0525,Bekasi,71,80,2,1,0,23,15.6,Ya,Baik,667.4
+PROP-0526,Bekasi,60,42,2,2,0,18,9.8,Tidak,Baik,577.6
+PROP-0527,Bandung,117,133,3,3,1,27,29.0,Ya,Baik,1933.8
+PROP-0528,Tangerang Selatan,113,105,2,1,1,24,4.2,Tidak,Baik,2036.7
+PROP-0529,Depok,88,80,2,1,2,27,5.9,Ya,Perlu Renovasi,1145.5
+PROP-0530,Tangerang Selatan,153,188,4,4,3,20,20.9,Tidak,Baik,2931.2
+PROP-0531,Tangerang Selatan,52,58,2,2,1,7,27.4,Ya,Baru/Renovasi Total,1035.1
+PROP-0532,Bekasi,89,51,1,1,1,3,4.4,Ya,Baru/Renovasi Total,1423.8
+PROP-0533,Tangerang Selatan,91,72,2,1,1,27,23.9,Tidak,Baik,1223.3
+PROP-0534,Tangerang Selatan,57,71,1,1,0,8,24.1,Ya,Baik,1026.3
+PROP-0535,Tangerang Selatan,200,113,2,2,1,7,19.2,Ya,Perlu Renovasi,2991.8
+PROP-0536,Bekasi,64,63,1,1,0,20,16.3,Ya,Baik,693.8
+PROP-0537,Bandung,87,99,2,1,0,18,11.3,Tidak,Baru/Renovasi Total,1638.0
+PROP-0538,Bekasi,158,166,4,3,2,0,12.2,Ya,Baik,2468.7
+PROP-0539,Depok,142,164,4,3,1,30,22.1,Tidak,Baik,1890.7
+PROP-0540,Bekasi,71,80,3,2,1,20,3.5,Tidak,Baru/Renovasi Total,996.9
+PROP-0541,Bekasi,144,159,3,3,0,20,19.3,Tidak,Baik,1903.5
+PROP-0542,Jakarta Selatan,123,148,4,4,0,3,10.0,Ya,Baik,3710.4
+PROP-0543,Jakarta Selatan,280,299,7,6,2,9,15.7,Tidak,Perlu Renovasi,7820.7
+PROP-0544,Jakarta Selatan,129,112,3,2,1,25,18.5,Ya,Baik,3262.8
+PROP-0545,Depok,104,96,2,1,1,7,28.5,Ya,Baik,1533.4
+PROP-0546,Bandung,78,88,2,2,0,2,19.2,Tidak,Baik,1269.3
+PROP-0547,Tangerang Selatan,82,103,3,2,1,11,8.4,Tidak,Baik,1901.1
+PROP-0548,Tangerang Selatan,79,61,2,2,0,25,3.9,Ya,Baru/Renovasi Total,1475.8
+PROP-0549,Bandung,190,156,4,3,3,8,20.6,Ya,Perlu Renovasi,2832.9
+PROP-0550,Bandung,111,144,3,3,1,2,18.1,Tidak,Baik,2391.3
+PROP-0551,Bekasi,138,140,3,2,1,3,22.0,Tidak,Baik,1615.0
+PROP-0552,Tangerang Selatan,201,139,3,2,2,5,15.5,Ya,Perlu Renovasi,3642.4
+PROP-0553,Jakarta Selatan,45,49,1,1,1,8,26.7,Ya,Baik,1275.3
+PROP-0554,Jakarta Selatan,183,246,6,6,1,25,29.6,Ya,Baik,5463.4
+PROP-0555,Jakarta Selatan,112,135,3,2,2,1,2.7,Tidak,Baik,3595.3
+PROP-0556,Tangerang Selatan,131,150,4,3,1,1,24.2,Ya,Perlu Renovasi,2365.5
+PROP-0557,Depok,79,57,1,1,0,17,2.6,Tidak,Baik,993.2
+PROP-0558,Jakarta Selatan,81,101,3,3,1,20,15.1,Tidak,Baru/Renovasi Total,2419.4
+PROP-0559,Jakarta Selatan,134,130,3,3,0,21,15.6,Tidak,Perlu Renovasi,3299.3
+PROP-0560,Jakarta Selatan,285,360,7,6,2,2,22.7,Tidak,Baru/Renovasi Total,8790.5
+PROP-0561,Depok,164,133,3,3,2,2,12.2,Ya,Baik,2432.9
+PROP-0562,Depok,182,109,2,2,2,17,26.5,Ya,Baik,2087.5
+PROP-0563,Depok,102,95,1,1,1,26,12.0,Tidak,Baik,1112.4
+PROP-0564,Tangerang Selatan,86,66,2,1,1,5,11.9,Ya,Baru/Renovasi Total,1871.9
+PROP-0565,Tangerang Selatan,80,90,2,2,0,0,8.3,Ya,Baru/Renovasi Total,1908.8
+PROP-0566,Jakarta Selatan,90,118,2,1,1,24,22.4,Ya,Baru/Renovasi Total,2703.4
+PROP-0567,Tangerang Selatan,48,53,1,1,1,14,3.8,Tidak,Baru/Renovasi Total,931.4
+PROP-0568,Bandung,82,103,3,2,2,10,12.6,Tidak,Baik,1321.4
+PROP-0569,Bandung,88,80,3,3,0,9,9.6,Ya,Baru/Renovasi Total,1494.1
+PROP-0570,Bekasi,102,119,3,2,1,3,8.5,Ya,Baru/Renovasi Total,1880.5
+PROP-0571,Bandung,116,142,4,4,1,13,3.4,Tidak,Perlu Renovasi,1975.4
+PROP-0572,Bekasi,127,142,3,3,1,1,7.3,Tidak,Baru/Renovasi Total,2128.9
+PROP-0573,Jakarta Selatan,109,104,2,2,1,12,15.1,Ya,Baik,3085.1
+PROP-0574,Bandung,87,91,3,2,1,15,16.9,Tidak,Baru/Renovasi Total,1562.7
+PROP-0575,Jakarta Selatan,50,56,1,1,1,11,9.7,Tidak,Baru/Renovasi Total,1499.4
+PROP-0576,Bekasi,87,65,2,1,2,21,21.3,Tidak,Baru/Renovasi Total,972.1
+PROP-0577,Tangerang Selatan,75,90,2,2,0,4,11.7,Tidak,Baru/Renovasi Total,1754.8
+PROP-0578,Tangerang Selatan,132,173,5,4,0,18,12.7,Tidak,Perlu Renovasi,2646.6
+PROP-0579,Bekasi,158,146,3,2,1,28,25.4,Tidak,Perlu Renovasi,1576.4
+PROP-0580,Tangerang Selatan,160,178,4,4,2,2,18.3,Ya,Perlu Renovasi,3119.6
+PROP-0581,Tangerang Selatan,149,170,4,3,2,20,30.6,Ya,Perlu Renovasi,2541.1
+PROP-0582,Tangerang Selatan,104,112,2,2,2,19,12.5,Tidak,Baik,1845.7
+PROP-0583,Tangerang Selatan,89,88,1,1,2,20,26.7,Ya,Baik,1384.8
+PROP-0584,Bandung,82,103,3,3,0,1,24.0,Ya,Baik,1461.4
+PROP-0585,Bekasi,60,55,2,1,0,26,28.7,Tidak,Baik,411.7
+PROP-0586,Depok,163,98,2,1,2,16,30.7,Tidak,Baru/Renovasi Total,1425.4
+PROP-0587,Jakarta Selatan,103,126,2,1,1,20,1.7,Ya,Baik,3130.4
+PROP-0588,Bekasi,67,73,1,1,0,10,4.2,Ya,Baik,1100.7
+PROP-0589,Jakarta Selatan,79,97,3,3,1,0,22.1,Ya,Baik,2480.3
+PROP-0590,Jakarta Selatan,78,52,1,1,1,18,13.4,Ya,Perlu Renovasi,1456.1
+PROP-0591,Tangerang Selatan,112,64,1,1,1,7,26.5,Tidak,Baik,1654.6
+PROP-0592,Bandung,169,219,6,5,2,30,1.9,Tidak,Baik,3125.8
+PROP-0593,Jakarta Selatan,96,64,1,1,0,10,26.1,Tidak,Baik,1836.3
+PROP-0594,Jakarta Selatan,45,54,1,1,0,7,5.6,Ya,Baik,1369.9
+PROP-0595,Depok,102,123,4,3,1,24,10.4,Ya,Baik,1612.6
+PROP-0596,Tangerang Selatan,103,115,3,2,1,16,31.1,Tidak,Perlu Renovasi,1690.8
+PROP-0597,Depok,100,66,2,2,0,19,3.1,Ya,Baru/Renovasi Total,1437.2
+PROP-0598,Depok,86,93,2,2,2,5,12.1,Ya,Baik,1469.1
+PROP-0599,Tangerang Selatan,120,151,3,3,2,6,4.1,Tidak,Baik,2789.2
+PROP-0600,Jakarta Selatan,113,101,3,2,2,20,27.5,Tidak,Baru/Renovasi Total,2668.6
+PROP-0601,Jakarta Selatan,109,96,2,1,1,12,22.9,Ya,Perlu Renovasi,2497.0
+PROP-0602,Bandung,130,118,2,1,0,6,25.9,Tidak,Baik,2033.6
+PROP-0603,Bandung,93,57,1,1,1,10,17.6,Ya,Baik,1279.5
+PROP-0604,Tangerang Selatan,91,115,2,1,0,30,12.4,Tidak,Baik,1482.5
+PROP-0605,Jakarta Selatan,191,238,6,6,1,9,1.6,Tidak,Perlu Renovasi,5707.7
+PROP-0606,Jakarta Selatan,138,186,4,4,1,7,10.0,Ya,Baru/Renovasi Total,4729.0
+PROP-0607,Depok,153,156,4,3,2,9,17.2,Ya,Perlu Renovasi,2065.9
+PROP-0608,Bekasi,180,207,5,5,2,21,21.8,Tidak,Baik,2371.9
+PROP-0609,Tangerang Selatan,136,97,2,2,2,10,8.5,Ya,Baik,2435.0
+PROP-0610,Bekasi,159,172,4,3,1,19,5.7,Tidak,Baik,2230.8
+PROP-0611,Bekasi,58,62,1,1,1,16,7.6,Tidak,Baik,856.8
+PROP-0612,Bandung,119,151,3,2,1,10,12.3,Tidak,Perlu Renovasi,1728.6
+PROP-0613,Jakarta Selatan,102,124,3,2,1,15,6.0,Tidak,Baik,3077.6
+PROP-0614,Jakarta Selatan,215,280,7,6,2,4,6.3,Ya,Perlu Renovasi,6827.4
+PROP-0615,Jakarta Selatan,159,198,5,5,2,9,2.8,Ya,Baru/Renovasi Total,5409.7
+PROP-0616,Bandung,85,106,2,2,1,25,27.6,Tidak,Perlu Renovasi,939.5
+PROP-0617,Bekasi,128,77,2,2,0,25,8.2,Ya,Baru/Renovasi Total,1463.1
+PROP-0618,Depok,118,145,3,3,2,19,26.6,Tidak,Baru/Renovasi Total,1733.6
+PROP-0619,Jakarta Selatan,132,137,4,3,1,4,14.9,Ya,Baik,3716.2
+PROP-0620,Tangerang Selatan,73,62,2,2,1,19,20.8,Ya,Baik,1068.8
+PROP-0621,Tangerang Selatan,127,76,2,2,2,8,3.8,Ya,Baik,2208.8
+PROP-0622,Depok,100,109,3,2,1,2,19.3,Tidak,Baru/Renovasi Total,1784.0
+PROP-0623,Tangerang Selatan,123,100,2,1,0,2,10.3,Ya,Baik,2213.0
+PROP-0624,Jakarta Selatan,82,76,2,1,1,30,4.4,Ya,Baru/Renovasi Total,2167.1
+PROP-0625,Bekasi,87,95,2,2,2,9,29.2,Ya,Baik,1019.9
+PROP-0626,Tangerang Selatan,176,225,6,5,3,6,19.9,Ya,Baru/Renovasi Total,4108.1
+PROP-0627,Depok,72,87,2,1,1,1,8.9,Tidak,Baik,1407.4
+PROP-0628,Jakarta Selatan,74,67,2,2,0,24,14.3,Tidak,Baru/Renovasi Total,1682.3
+PROP-0629,Bekasi,108,93,4,4,0,7,12.4,Ya,Perlu Renovasi,1624.8
+PROP-0630,Depok,81,60,1,1,2,11,22.9,Ya,Baik,984.7
+PROP-0631,Bandung,77,65,2,1,1,29,20.0,Tidak,Baik,715.6
+PROP-0632,Depok,115,73,2,2,0,21,2.1,Tidak,Baik,1275.5
+PROP-0633,Bandung,60,80,2,1,0,29,7.5,Ya,Baik,814.0
+PROP-0634,Bandung,73,74,2,1,1,28,16.1,Ya,Baik,1067.6
+PROP-0635,Depok,250,163,4,3,2,8,15.1,Ya,Baik,3404.4
+PROP-0636,Bandung,132,110,3,3,0,10,17.3,Ya,Baik,2056.1
+PROP-0637,Tangerang Selatan,82,81,1,1,0,18,23.3,Tidak,Baik,1253.1
+PROP-0638,Tangerang Selatan,130,127,3,3,1,19,22.3,Ya,Baik,2368.8
+PROP-0639,Jakarta Selatan,138,80,2,2,1,22,12.9,Tidak,Baru/Renovasi Total,3148.3
+PROP-0640,Depok,164,215,6,5,3,16,28.3,Ya,Perlu Renovasi,2446.2
+PROP-0641,Bekasi,104,80,2,2,1,12,3.4,Ya,Perlu Renovasi,1348.9
+PROP-0642,Bekasi,162,91,3,3,1,0,19.3,Tidak,Baik,1962.1
+PROP-0643,Jakarta Selatan,49,36,1,1,0,0,30.5,Ya,Baru/Renovasi Total,1419.3
+PROP-0644,Depok,72,73,1,1,0,27,18.2,Tidak,Baik,818.7
+PROP-0645,Jakarta Selatan,117,77,2,1,2,7,15.4,Tidak,Baru/Renovasi Total,2801.5
+PROP-0646,Bekasi,125,73,2,1,1,12,5.6,Tidak,Baik,1260.7
+PROP-0647,Jakarta Selatan,76,65,2,1,0,5,26.2,Ya,Baru/Renovasi Total,1828.4
+PROP-0648,Bandung,122,128,3,3,0,2,12.9,Ya,Baik,2199.8
+PROP-0649,Tangerang Selatan,86,55,1,1,1,15,22.9,Ya,Baru/Renovasi Total,1543.7
+PROP-0650,Tangerang Selatan,98,78,2,1,1,9,7.5,Ya,Baik,1762.4
+PROP-0651,Bandung,166,147,4,4,1,6,2.8,Ya,Baik,2991.1
+PROP-0652,Depok,158,107,2,2,3,21,10.8,Ya,Perlu Renovasi,1973.6
+PROP-0653,Jakarta Selatan,74,71,2,1,1,20,10.1,Ya,Baru/Renovasi Total,1687.3
+PROP-0654,Depok,72,45,1,1,1,2,28.1,Ya,Baik,611.0
+PROP-0655,Jakarta Selatan,93,55,2,1,0,13,27.9,Tidak,Baru/Renovasi Total,2083.6
+PROP-0656,Bandung,109,105,3,3,1,15,17.8,Tidak,Baik,1767.6
+PROP-0657,Depok,85,64,3,3,1,3,2.1,Ya,Perlu Renovasi,1367.4
+PROP-0658,Tangerang Selatan,167,105,3,2,2,30,8.5,Tidak,Baik,2429.9
+PROP-0659,Depok,126,112,2,1,2,28,21.0,Ya,Baik,1719.6
+PROP-0660,Jakarta Selatan,129,165,5,4,1,12,4.6,Ya,Baru/Renovasi Total,4214.6
+PROP-0661,Bekasi,66,75,2,1,0,26,22.9,Ya,Baik,657.3
+PROP-0662,Bandung,175,210,5,5,2,26,1.9,Tidak,Baik,3362.7
+PROP-0663,Bandung,45,56,2,1,1,0,22.3,Ya,Baik,931.9
+PROP-0664,Tangerang Selatan,153,203,5,4,3,24,27.3,Ya,Baik,3285.9
+PROP-0665,Tangerang Selatan,160,186,5,4,1,4,15.8,Tidak,Baik,3293.8
+PROP-0666,Jakarta Selatan,92,95,2,2,1,17,26.8,Ya,Baru/Renovasi Total,2212.9
+PROP-0667,Bekasi,183,154,4,4,2,11,25.3,Tidak,Perlu Renovasi,1990.7
+PROP-0668,Depok,107,74,1,1,2,10,22.0,Ya,Baru/Renovasi Total,1130.1
+PROP-0669,Depok,113,124,3,2,1,8,15.1,Tidak,Baik,1730.0
+PROP-0670,Bandung,126,170,4,3,0,27,9.8,Tidak,Baik,2162.6
+PROP-0671,Jakarta Selatan,393,363,7,6,1,6,27.8,Tidak,Baru/Renovasi Total,10408.2
+PROP-0672,Jakarta Selatan,188,212,5,4,2,13,21.3,Tidak,Baik,5249.9
+PROP-0673,Jakarta Selatan,146,138,4,3,1,29,25.8,Tidak,Baik,3574.9
+PROP-0674,Tangerang Selatan,76,68,2,2,0,23,18.3,Ya,Baik,1088.4
+PROP-0675,Jakarta Selatan,116,102,2,2,1,28,6.7,Tidak,Perlu Renovasi,2670.0
+PROP-0676,Depok,79,75,2,2,0,2,31.4,Tidak,Baru/Renovasi Total,970.0
+PROP-0677,Tangerang Selatan,153,129,4,3,3,15,7.1,Ya,Baik,2961.4
+PROP-0678,Jakarta Selatan,116,133,4,4,1,29,29.3,Tidak,Baru/Renovasi Total,3106.0
+PROP-0679,Bekasi,70,87,1,1,1,6,7.8,Ya,Baik,993.1
+PROP-0680,Jakarta Selatan,114,143,3,2,1,26,12.9,Ya,Perlu Renovasi,3045.4
+PROP-0681,Bekasi,78,57,1,1,0,0,14.9,Ya,Baik,1123.5
+PROP-0682,Tangerang Selatan,117,148,4,3,2,5,29.6,Tidak,Baru/Renovasi Total,2269.0
+PROP-0683,Depok,78,64,2,2,0,25,28.6,Tidak,Baru/Renovasi Total,951.9
+PROP-0684,Bandung,111,89,2,1,2,5,26.6,Tidak,Baik,1493.2
+PROP-0685,Jakarta Selatan,148,167,4,4,1,26,13.0,Ya,Baik,4106.7
+PROP-0686,Depok,108,86,3,3,2,9,1.6,Tidak,Baik,1701.6
+PROP-0687,Bandung,94,56,2,2,1,11,22.3,Tidak,Baru/Renovasi Total,1139.0
+PROP-0688,Depok,119,101,3,3,1,21,14.0,Ya,Baru/Renovasi Total,1762.8
+PROP-0689,Tangerang Selatan,145,163,4,4,1,18,24.6,Tidak,Perlu Renovasi,2644.8
+PROP-0690,Tangerang Selatan,71,58,1,1,1,5,25.7,Ya,Perlu Renovasi,1020.3
+PROP-0691,Bekasi,122,129,3,3,2,13,14.9,Ya,Baik,1793.9
+PROP-0692,Bandung,186,201,5,4,2,2,24.3,Tidak,Perlu Renovasi,3145.6
+PROP-0693,Jakarta Selatan,138,157,4,4,0,9,27.1,Ya,Baru/Renovasi Total,4000.7
+PROP-0694,Jakarta Selatan,113,143,4,4,1,8,29.8,Tidak,Baik,3286.3
+PROP-0695,Tangerang Selatan,142,127,3,2,2,22,19.3,Tidak,Baru/Renovasi Total,2369.8
+PROP-0696,Tangerang Selatan,132,90,1,1,1,29,25.2,Ya,Perlu Renovasi,1820.8
+PROP-0697,Tangerang Selatan,149,120,2,1,1,28,16.6,Ya,Baik,2401.5
+PROP-0698,Tangerang Selatan,49,44,1,1,1,19,2.8,Tidak,Baik,827.7
+PROP-0699,Jakarta Selatan,59,66,2,1,0,18,6.2,Ya,Baik,1659.4
+PROP-0700,Jakarta Selatan,164,92,2,1,3,21,5.4,Tidak,Baik,3676.8
+PROP-0701,Bandung,60,48,1,1,1,14,6.7,Tidak,Baik,958.4
+PROP-0702,Jakarta Selatan,129,151,3,2,1,8,1.8,Tidak,Baru/Renovasi Total,3890.2
+PROP-0703,Jakarta Selatan,96,104,3,3,1,18,27.7,Tidak,Perlu Renovasi,2185.4
+PROP-0704,Tangerang Selatan,74,84,2,1,1,7,18.6,Ya,Baru/Renovasi Total,1623.2
+PROP-0705,Bandung,126,151,3,3,1,21,13.2,Ya,Baru/Renovasi Total,2456.3
+PROP-0706,Bekasi,119,140,3,3,2,3,14.0,Ya,Baik,1854.7
+PROP-0707,Bekasi,256,281,7,6,2,4,15.6,Tidak,Baik,3731.5
+PROP-0708,Jakarta Selatan,86,78,3,3,1,18,3.8,Ya,Baik,2479.1
+PROP-0709,Bandung,196,262,7,6,2,13,9.9,Tidak,Baik,4017.9
+PROP-0710,Tangerang Selatan,127,128,3,3,1,17,27.5,Tidak,Baik,2134.4
+PROP-0711,Tangerang Selatan,84,60,1,1,2,24,24.2,Ya,Baik,1289.9
+PROP-0712,Depok,151,118,3,3,3,28,18.7,Ya,Baik,1746.8
+PROP-0713,Bandung,138,152,3,3,1,18,16.2,Tidak,Baru/Renovasi Total,2480.7
+PROP-0714,Bekasi,112,144,3,2,2,5,9.4,Ya,Baik,1948.0
+PROP-0715,Bandung,122,85,1,1,1,4,15.9,Tidak,Baru/Renovasi Total,1623.4
+PROP-0716,Bandung,87,54,1,1,1,25,19.7,Tidak,Baik,992.1
+PROP-0717,Tangerang Selatan,79,99,2,2,0,10,23.2,Tidak,Baru/Renovasi Total,1591.9
+PROP-0718,Tangerang Selatan,149,191,5,5,1,23,6.6,Tidak,Baik,3271.8
+PROP-0719,Jakarta Selatan,101,78,1,1,2,4,26.3,Tidak,Baik,2205.2
+PROP-0720,Bandung,106,90,2,2,1,26,12.0,Tidak,Perlu Renovasi,1359.4
+PROP-0721,Jakarta Selatan,123,133,2,2,1,7,16.8,Ya,Perlu Renovasi,3205.3
+PROP-0722,Bandung,122,99,3,2,1,26,20.0,Tidak,Baik,1430.0
+PROP-0723,Tangerang Selatan,62,78,2,1,0,4,16.4,Ya,Baru/Renovasi Total,1444.6
+PROP-0724,Tangerang Selatan,184,117,3,2,1,10,18.9,Ya,Baik,3047.6
+PROP-0725,Jakarta Selatan,115,67,2,2,1,25,4.9,Tidak,Baik,2567.6
+PROP-0726,Tangerang Selatan,101,72,1,1,0,12,14.7,Tidak,Baik,1489.7
+PROP-0727,Bandung,131,102,2,1,1,5,10.1,Tidak,Baik,2002.7
+PROP-0728,Jakarta Selatan,121,77,2,2,1,30,4.1,Ya,Baik,2870.2
+PROP-0729,Tangerang Selatan,149,90,1,1,1,4,7.3,Ya,Baru/Renovasi Total,2581.6
+PROP-0730,Jakarta Selatan,136,157,4,3,0,17,19.9,Ya,Baik,3791.8
+PROP-0731,Tangerang Selatan,147,100,2,1,1,25,7.5,Ya,Baik,2587.0
+PROP-0732,Jakarta Selatan,189,242,6,6,3,9,7.0,Tidak,Baik,5955.9
+PROP-0733,Tangerang Selatan,157,133,4,4,2,15,18.4,Ya,Baru/Renovasi Total,3076.7
+PROP-0734,Bandung,103,112,2,1,1,21,29.1,Ya,Baik,1666.6
+PROP-0735,Tangerang Selatan,70,51,1,1,1,13,25.6,Tidak,Baik,857.9
+PROP-0736,Tangerang Selatan,214,159,3,3,1,22,29.1,Ya,Baik,3411.5
+PROP-0737,Depok,100,101,3,2,1,14,19.3,Tidak,Baru/Renovasi Total,1638.7
+PROP-0738,Jakarta Selatan,91,91,2,2,1,2,14.0,Tidak,Perlu Renovasi,2107.8
+PROP-0739,Tangerang Selatan,55,64,1,1,1,2,23.8,Tidak,Baik,742.4
+PROP-0740,Depok,126,146,3,2,1,11,9.5,Ya,Perlu Renovasi,2016.6
+PROP-0741,Tangerang Selatan,117,127,3,2,1,22,3.9,Ya,Baru/Renovasi Total,2483.8
+PROP-0742,Bekasi,60,55,1,1,0,14,12.0,Ya,Perlu Renovasi,640.3
+PROP-0743,Depok,132,167,5,5,2,10,10.6,Tidak,Baru/Renovasi Total,2382.2
+PROP-0744,Bekasi,90,94,2,2,2,9,22.1,Ya,Baik,1285.0
+PROP-0745,Bandung,323,434,7,6,1,19,18.3,Ya,Baik,6239.3
+PROP-0746,Jakarta Selatan,88,106,2,2,1,14,5.7,Tidak,Baru/Renovasi Total,2765.4
+PROP-0747,Tangerang Selatan,92,54,1,1,1,17,29.2,Ya,Baik,1081.4
+PROP-0748,Tangerang Selatan,77,62,1,1,1,24,19.6,Tidak,Baik,1064.6
+PROP-0749,Jakarta Selatan,183,184,4,4,3,30,15.5,Tidak,Baik,5104.9
+PROP-0750,Bekasi,95,107,3,2,2,13,30.1,Tidak,Baik,966.8
+PROP-0751,Bekasi,82,81,2,2,1,28,4.5,Tidak,Baru/Renovasi Total,1036.8
+PROP-0752,Depok,146,172,4,3,1,24,25.6,Ya,Baru/Renovasi Total,2230.7
+PROP-0753,Depok,63,49,2,1,1,5,12.6,Tidak,Baik,829.1
+PROP-0754,Jakarta Selatan,141,98,2,2,1,13,22.7,Tidak,Baru/Renovasi Total,2930.0
+PROP-0755,Depok,224,133,2,2,2,15,29.9,Ya,Baru/Renovasi Total,2641.5
+PROP-0756,Bekasi,138,139,3,3,1,1,17.3,Ya,Baru/Renovasi Total,2074.1
+PROP-0757,Depok,142,156,3,3,1,18,2.2,Ya,Baik,2297.0
+PROP-0758,Tangerang Selatan,156,127,3,2,3,4,2.4,Ya,Baik,3131.2
+PROP-0759,Bekasi,218,227,5,4,1,10,11.6,Tidak,Baru/Renovasi Total,3224.7
+PROP-0760,Tangerang Selatan,178,105,2,1,2,10,25.3,Tidak,Baik,2614.6
+PROP-0761,Depok,131,82,3,2,1,30,10.3,Tidak,Baru/Renovasi Total,1413.5
+PROP-0762,Depok,158,176,4,4,2,20,11.7,Ya,Perlu Renovasi,2310.4
+PROP-0763,Tangerang Selatan,77,65,2,2,0,28,25.4,Ya,Perlu Renovasi,818.1
+PROP-0764,Bekasi,150,163,5,4,1,24,5.0,Tidak,Baik,2178.0
+PROP-0765,Bandung,74,90,2,1,0,25,27.3,Ya,Perlu Renovasi,729.4
+PROP-0766,Jakarta Selatan,95,117,3,2,1,18,9.6,Tidak,Baru/Renovasi Total,2903.7
+PROP-0767,Bandung,45,36,1,1,0,17,3.1,Tidak,Baik,779.7
+PROP-0768,Depok,129,121,3,2,0,25,5.1,Tidak,Baik,1403.5
+PROP-0769,Bekasi,85,97,2,2,1,7,30.6,Ya,Perlu Renovasi,837.7
+PROP-0770,Bandung,171,200,4,3,1,22,15.3,Ya,Perlu Renovasi,2661.1
+PROP-0771,Depok,129,152,3,2,1,11,9.3,Ya,Baik,2154.2
+PROP-0772,Bandung,172,126,3,3,1,8,17.4,Ya,Baru/Renovasi Total,2840.3
+PROP-0773,Jakarta Selatan,71,50,1,1,0,2,22.3,Tidak,Baru/Renovasi Total,1522.5
+PROP-0774,Jakarta Selatan,167,171,4,3,3,5,11.2,Ya,Baik,4959.3
+PROP-0775,Bekasi,255,291,7,6,1,20,23.6,Ya,Baru/Renovasi Total,3956.9
+PROP-0776,Bandung,149,120,3,2,1,20,9.2,Tidak,Baru/Renovasi Total,2391.5
+PROP-0777,Bandung,151,96,2,2,2,25,4.9,Ya,Baik,2132.6
+PROP-0778,Bekasi,118,133,3,2,1,23,18.3,Tidak,Baik,1491.0
+PROP-0779,Depok,89,70,1,1,2,0,6.1,Ya,Baik,1601.8
+PROP-0780,Tangerang Selatan,149,102,2,2,1,16,30.2,Tidak,Perlu Renovasi,1739.0
+PROP-0781,Bandung,60,40,1,1,0,2,1.5,Tidak,Baik,1059.7
+PROP-0782,Tangerang Selatan,93,75,2,1,1,26,24.5,Tidak,Baik,1062.5
+PROP-0783,Bekasi,54,55,1,1,0,17,10.0,Ya,Perlu Renovasi,307.4
+PROP-0784,Depok,83,69,2,2,1,17,27.3,Ya,Baru/Renovasi Total,876.6
+PROP-0785,Depok,142,80,1,1,2,1,3.3,Tidak,Baru/Renovasi Total,1937.6
+PROP-0786,Tangerang Selatan,135,85,2,1,0,3,30.6,Tidak,Baik,2011.5
+PROP-0787,Bandung,112,88,3,2,2,0,4.6,Tidak,Baru/Renovasi Total,1801.5
+PROP-0788,Depok,118,127,3,3,1,9,25.5,Ya,Baru/Renovasi Total,1946.6
+PROP-0789,Bandung,52,36,1,1,0,30,17.3,Ya,Baik,444.4
+PROP-0790,Jakarta Selatan,95,95,2,2,2,24,14.6,Tidak,Baik,2228.8
+PROP-0791,Depok,84,54,1,1,1,29,10.0,Ya,Baik,964.3
+PROP-0792,Bekasi,84,60,2,1,2,4,27.2,Ya,Perlu Renovasi,693.3
+PROP-0793,Bekasi,140,96,2,1,2,4,7.6,Ya,Baik,2109.1
+PROP-0794,Bandung,78,47,1,1,1,8,23.5,Tidak,Baik,882.4
+PROP-0795,Jakarta Selatan,86,93,1,1,1,13,15.1,Ya,Perlu Renovasi,2180.9
+PROP-0796,Jakarta Selatan,48,44,1,1,0,20,32.0,Ya,Baik,924.3
+PROP-0797,Depok,98,119,3,2,1,12,20.1,Ya,Baru/Renovasi Total,1816.6
+PROP-0798,Jakarta Selatan,71,45,2,1,0,12,4.7,Ya,Baik,1895.7
+PROP-0799,Bandung,113,75,2,2,1,26,14.3,Tidak,Baik,1478.5
+PROP-0800,Tangerang Selatan,75,60,1,1,0,29,3.5,Ya,Baru/Renovasi Total,1508.1
+PROP-0801,Depok,115,134,3,3,1,23,10.2,Ya,Baik,1941.4
+PROP-0802,Jakarta Selatan,104,83,2,1,1,26,12.0,Tidak,Perlu Renovasi,2286.5
+PROP-0803,Depok,215,188,4,4,1,0,27.5,Ya,Baru/Renovasi Total,3085.8
+PROP-0804,Tangerang Selatan,134,106,2,1,1,16,27.1,Ya,Baru/Renovasi Total,2389.5
+PROP-0805,Jakarta Selatan,53,36,1,1,0,19,1.9,Tidak,Baik,1082.8
+PROP-0806,Tangerang Selatan,66,86,2,2,0,7,17.7,Tidak,Baik,1279.8
+PROP-0807,Tangerang Selatan,112,111,2,2,1,2,8.3,Ya,Baik,2256.9
+PROP-0808,Bandung,76,90,3,3,1,16,11.3,Ya,Perlu Renovasi,1335.3
+PROP-0809,Jakarta Selatan,45,48,1,1,0,26,2.2,Ya,Baik,1358.9
+PROP-0810,Depok,189,182,5,4,1,11,24.4,Tidak,Perlu Renovasi,2380.0
+PROP-0811,Bandung,147,91,2,1,1,24,30.5,Tidak,Baru/Renovasi Total,1566.3
+PROP-0812,Bekasi,135,144,4,3,1,24,8.2,Ya,Perlu Renovasi,1880.5
+PROP-0813,Bandung,86,58,2,1,0,24,11.9,Tidak,Baik,1123.9
+PROP-0814,Bandung,130,115,3,3,0,24,7.8,Ya,Perlu Renovasi,2086.2
+PROP-0815,Depok,83,87,2,2,0,17,29.9,Ya,Baru/Renovasi Total,1172.1
+PROP-0816,Bekasi,119,140,3,3,1,13,1.8,Ya,Baru/Renovasi Total,2170.5
+PROP-0817,Jakarta Selatan,76,83,3,2,0,29,19.3,Ya,Baik,1830.3
+PROP-0818,Depok,202,220,5,5,1,10,28.1,Tidak,Perlu Renovasi,2821.0
+PROP-0819,Bekasi,59,39,1,1,1,26,7.2,Tidak,Baik,723.7
+PROP-0820,Depok,180,149,3,2,1,15,19.5,Ya,Baru/Renovasi Total,2451.9
+PROP-0821,Bekasi,112,65,2,1,1,26,3.0,Ya,Baik,1116.4
+PROP-0822,Bekasi,90,101,3,2,1,3,26.3,Tidak,Baik,1120.1
+PROP-0823,Tangerang Selatan,118,155,3,2,1,30,9.9,Ya,Baik,2592.1
+PROP-0824,Bandung,147,112,4,3,1,17,31.7,Ya,Perlu Renovasi,1881.2
+PROP-0825,Depok,190,118,3,2,2,6,29.6,Tidak,Perlu Renovasi,2174.3
+PROP-0826,Jakarta Selatan,125,116,3,2,1,10,23.8,Ya,Baru/Renovasi Total,3244.7
+PROP-0827,Bandung,77,95,2,1,0,15,16.7,Ya,Baik,1141.9
+PROP-0828,Tangerang Selatan,112,111,3,3,1,15,24.9,Ya,Baik,2162.6
+PROP-0829,Bekasi,227,133,3,3,1,2,5.5,Ya,Baru/Renovasi Total,2748.8
+PROP-0830,Depok,188,250,6,6,2,24,11.0,Tidak,Baru/Renovasi Total,3324.1
+PROP-0831,Tangerang Selatan,158,192,5,4,1,22,2.3,Ya,Baik,3660.4
+PROP-0832,Bekasi,151,99,3,2,1,23,21.2,Tidak,Perlu Renovasi,1306.2
+PROP-0833,Depok,145,187,4,4,1,8,26.1,Ya,Baru/Renovasi Total,2391.8
+PROP-0834,Tangerang Selatan,175,159,4,4,2,7,30.4,Tidak,Baru/Renovasi Total,3305.9
+PROP-0835,Jakarta Selatan,92,78,1,1,1,6,22.4,Ya,Baik,2251.3
+PROP-0836,Bandung,64,59,2,1,0,30,23.8,Tidak,Baru/Renovasi Total,671.6
+PROP-0837,Jakarta Selatan,113,138,3,2,1,24,28.8,Tidak,Baik,3145.8
+PROP-0838,Bandung,79,85,2,1,1,26,30.1,Tidak,Perlu Renovasi,669.7
+PROP-0839,Tangerang Selatan,72,43,1,1,0,16,16.5,Tidak,Baik,782.3
+PROP-0840,Depok,82,108,2,1,1,10,4.8,Ya,Baru/Renovasi Total,1531.1
+PROP-0841,Bandung,297,198,5,5,2,30,15.7,Tidak,Baik,4301.0
+PROP-0842,Jakarta Selatan,116,133,3,3,0,3,18.5,Tidak,Baik,3298.4
+PROP-0843,Depok,127,134,4,4,2,3,20.8,Tidak,Perlu Renovasi,1662.1
+PROP-0844,Bekasi,67,47,1,1,0,4,31.7,Tidak,Baik,280.0
+PROP-0845,Bekasi,53,36,1,1,0,7,29.5,Ya,Baru/Renovasi Total,664.4
+PROP-0846,Depok,79,98,2,1,0,9,13.6,Ya,Perlu Renovasi,1046.5
+PROP-0847,Depok,195,173,4,3,3,16,5.0,Tidak,Baik,2624.8
+PROP-0848,Bekasi,126,135,3,3,2,5,8.1,Tidak,Baru/Renovasi Total,1989.9
+PROP-0849,Bandung,140,133,3,2,1,8,6.8,Ya,Baik,2619.5
+PROP-0850,Bekasi,148,168,5,4,1,9,12.4,Tidak,Baru/Renovasi Total,2382.9
+PROP-0851,Tangerang Selatan,87,81,2,2,1,7,28.2,Tidak,Baik,1337.7
+PROP-0852,Bandung,192,150,4,3,3,14,14.9,Tidak,Baik,2886.7
+PROP-0853,Tangerang Selatan,85,71,1,1,1,17,18.8,Ya,Perlu Renovasi,1109.5
+PROP-0854,Jakarta Selatan,193,239,6,6,3,22,7.0,Ya,Baik,6177.4
+PROP-0855,Tangerang Selatan,131,121,2,1,1,4,16.5,Ya,Baik,2224.5
+PROP-0856,Jakarta Selatan,54,39,1,1,0,17,28.1,Tidak,Baik,722.7
+PROP-0857,Jakarta Selatan,82,106,2,2,1,26,25.1,Tidak,Baru/Renovasi Total,2200.4
+PROP-0858,Tangerang Selatan,54,64,2,1,1,0,4.0,Tidak,Baik,992.2
+PROP-0859,Jakarta Selatan,175,104,3,2,1,1,27.8,Tidak,Baik,3739.9
+PROP-0860,Bekasi,109,147,4,3,0,26,9.9,Tidak,Perlu Renovasi,1218.0
+PROP-0861,Jakarta Selatan,45,50,1,1,0,9,21.8,Tidak,Baik,1042.4
+PROP-0862,Jakarta Selatan,128,87,2,2,1,5,6.0,Ya,Baik,3115.4
+PROP-0863,Jakarta Selatan,89,66,2,2,2,26,22.1,Ya,Baru/Renovasi Total,2022.2
+PROP-0864,Jakarta Selatan,61,67,2,1,0,27,2.6,Ya,Baik,1627.6
+PROP-0865,Tangerang Selatan,215,252,6,6,1,23,19.8,Ya,Perlu Renovasi,4307.3
+PROP-0866,Depok,115,85,2,1,1,18,21.2,Ya,Baik,1333.4
+PROP-0867,Bandung,98,74,2,1,1,20,9.0,Ya,Baik,1588.1
+PROP-0868,Bandung,94,75,1,1,2,30,30.1,Ya,Baik,1187.2
+PROP-0869,Bandung,60,62,2,1,0,10,2.9,Ya,Baik,1128.5
+PROP-0870,Jakarta Selatan,65,45,2,1,0,17,28.7,Ya,Baik,1161.3
+PROP-0871,Tangerang Selatan,184,117,4,4,2,27,13.1,Tidak,Baik,2786.0
+PROP-0872,Jakarta Selatan,91,99,3,3,1,15,23.3,Tidak,Baik,2637.2
+PROP-0873,Bekasi,111,130,3,2,1,7,21.4,Tidak,Baik,1389.3
+PROP-0874,Jakarta Selatan,49,47,2,1,1,3,6.6,Tidak,Baru/Renovasi Total,1472.7
+PROP-0875,Depok,65,55,2,1,0,10,11.2,Tidak,Baik,807.4
+PROP-0876,Tangerang Selatan,140,125,4,3,0,9,17.7,Tidak,Baik,2516.8
+PROP-0877,Tangerang Selatan,128,110,3,2,2,15,27.3,Ya,Perlu Renovasi,2003.7
+PROP-0878,Bandung,222,293,7,6,2,11,30.6,Ya,Perlu Renovasi,4334.1
+PROP-0879,Bekasi,188,219,5,4,2,21,2.1,Ya,Baik,2993.8
+PROP-0880,Bandung,100,72,2,1,2,2,12.3,Tidak,Perlu Renovasi,1321.7
+PROP-0881,Depok,133,114,2,2,1,10,21.9,Ya,Baik,1855.4
+PROP-0882,Bandung,97,96,3,3,1,30,17.6,Ya,Perlu Renovasi,1174.9
+PROP-0883,Bekasi,250,260,6,5,1,23,30.3,Ya,Perlu Renovasi,3175.0
+PROP-0884,Bandung,174,161,4,4,1,15,2.0,Tidak,Perlu Renovasi,2728.8
+PROP-0885,Tangerang Selatan,118,141,3,2,1,23,14.9,Tidak,Baru/Renovasi Total,2517.5
+PROP-0886,Depok,119,139,4,4,0,2,21.9,Ya,Baik,2071.2
+PROP-0887,Bekasi,196,187,5,5,3,27,8.1,Ya,Perlu Renovasi,2548.6
+PROP-0888,Tangerang Selatan,139,171,4,4,1,24,23.6,Tidak,Baik,2516.4
+PROP-0889,Bandung,205,236,5,5,1,9,4.0,Tidak,Baik,3631.6
+PROP-0890,Bandung,46,54,1,1,0,28,15.3,Ya,Baik,606.5
+PROP-0891,Depok,132,174,4,4,1,20,22.1,Tidak,Perlu Renovasi,1540.5
+PROP-0892,Tangerang Selatan,89,68,1,1,0,15,9.6,Ya,Baru/Renovasi Total,1599.4
+PROP-0893,Depok,222,170,5,5,3,25,3.8,Ya,Baik,3093.0
+PROP-0894,Bandung,204,257,7,6,1,24,30.7,Ya,Baik,3765.7
+PROP-0895,Bekasi,111,130,3,3,1,6,29.4,Tidak,Baik,1359.3
+PROP-0896,Jakarta Selatan,203,262,6,5,2,30,29.8,Ya,Baru/Renovasi Total,6077.2
+PROP-0897,Depok,224,135,3,2,1,14,31.3,Ya,Baik,2621.7
+PROP-0898,Jakarta Selatan,113,119,3,2,1,14,7.1,Tidak,Perlu Renovasi,2828.5
+PROP-0899,Bekasi,296,197,5,5,2,9,6.3,Tidak,Baik,3677.3
+PROP-0900,Tangerang Selatan,109,104,2,2,2,2,2.5,Tidak,Perlu Renovasi,2276.2
+PROP-0901,Depok,101,68,1,1,1,5,28.7,Ya,Baru/Renovasi Total,1336.7
+PROP-0902,Bekasi,155,101,2,1,1,25,24.5,Ya,Baik,1464.1
+PROP-0903,Jakarta Selatan,95,53,1,1,1,17,20.8,Tidak,Baik,1656.9
+PROP-0904,Jakarta Selatan,114,120,3,2,1,21,29.8,Tidak,Perlu Renovasi,2714.5
+PROP-0905,Tangerang Selatan,193,162,4,4,3,27,19.0,Tidak,Perlu Renovasi,2934.0
+PROP-0906,Tangerang Selatan,111,70,2,2,1,4,5.5,Tidak,Baik,1851.5
+PROP-0907,Tangerang Selatan,56,45,1,1,0,15,6.9,Tidak,Baik,924.3
+PROP-0908,Bandung,127,87,4,3,1,12,5.5,Ya,Baik,1944.7
+PROP-0909,Bandung,83,108,3,3,1,2,10.9,Ya,Perlu Renovasi,1462.1
+PROP-0910,Bandung,155,125,3,3,2,29,13.1,Ya,Baik,2174.3
+PROP-0911,Bandung,145,118,2,1,1,14,25.8,Ya,Perlu Renovasi,2090.9
+PROP-0912,Tangerang Selatan,198,242,6,5,3,22,7.3,Tidak,Baik,4456.0
+PROP-0913,Tangerang Selatan,158,169,4,3,3,26,23.6,Ya,Baik,3197.7
+PROP-0914,Tangerang Selatan,170,190,4,3,2,19,16.5,Tidak,Baik,3516.5
+PROP-0915,Bandung,84,89,2,1,0,26,32.0,Tidak,Perlu Renovasi,654.7
+PROP-0916,Bekasi,152,199,5,5,2,29,25.2,Tidak,Baru/Renovasi Total,1952.9
+PROP-0917,Tangerang Selatan,242,173,5,5,2,5,31.1,Tidak,Baik,4135.0
+PROP-0918,Tangerang Selatan,83,111,3,3,1,24,11.9,Tidak,Perlu Renovasi,1578.7
+PROP-0919,Depok,226,275,7,6,2,27,5.3,Tidak,Baik,3832.2
+PROP-0920,Depok,88,90,2,2,1,29,16.9,Tidak,Perlu Renovasi,674.1
+PROP-0921,Bandung,78,84,2,1,0,21,5.3,Tidak,Baik,1239.3
+PROP-0922,Tangerang Selatan,124,133,4,4,1,3,16.5,Tidak,Baru/Renovasi Total,2596.8
+PROP-0923,Bandung,146,87,3,3,1,14,9.7,Tidak,Baru/Renovasi Total,2121.1
+PROP-0924,Depok,158,114,3,3,2,25,16.5,Ya,Baik,1864.3
+PROP-0925,Bekasi,75,99,2,2,1,30,30.5,Ya,Baik,516.1
+PROP-0926,Bandung,131,128,3,3,1,17,10.3,Ya,Baik,2147.1
+PROP-0927,Bandung,84,72,2,2,2,8,31.8,Ya,Baik,808.7
+PROP-0928,Jakarta Selatan,61,71,2,2,1,30,8.5,Ya,Baik,1625.0
+PROP-0929,Jakarta Selatan,76,74,2,1,0,29,7.8,Tidak,Perlu Renovasi,1555.4
+PROP-0930,Depok,81,45,1,1,1,19,18.1,Tidak,Baru/Renovasi Total,653.5
+PROP-0931,Tangerang Selatan,135,154,4,4,1,3,27.2,Ya,Baik,2766.8
+PROP-0932,Bekasi,174,198,6,5,2,15,24.4,Tidak,Baik,2354.8
+PROP-0933,Bandung,61,42,1,1,0,17,23.6,Tidak,Perlu Renovasi,296.3
+PROP-0934,Jakarta Selatan,127,167,3,3,0,30,10.1,Tidak,Baik,3838.1
+PROP-0935,Depok,69,50,1,1,0,4,2.2,Tidak,Baik,884.2
+PROP-0936,Jakarta Selatan,141,129,4,3,1,12,6.4,Ya,Baik,3942.7
+PROP-0937,Bandung,86,55,1,1,1,5,12.2,Ya,Baik,1144.5
+PROP-0938,Bandung,72,74,2,1,0,25,31.1,Tidak,Baru/Renovasi Total,859.2
+PROP-0939,Depok,151,128,3,2,1,21,29.6,Ya,Baik,1800.9
+PROP-0940,Jakarta Selatan,87,72,2,1,2,18,7.6,Ya,Perlu Renovasi,2097.6
+PROP-0941,Bekasi,97,118,3,2,1,11,23.6,Tidak,Baru/Renovasi Total,1199.7
+PROP-0942,Bekasi,45,36,1,1,0,30,19.2,Tidak,Baik,280.0
+PROP-0943,Tangerang Selatan,161,191,3,3,2,14,3.0,Ya,Baik,3487.0
+PROP-0944,Bandung,153,154,3,2,3,29,12.8,Ya,Baik,2718.6
+PROP-0945,Bandung,110,147,3,2,1,8,16.3,Ya,Baik,1996.3
+PROP-0946,Depok,60,61,2,1,0,6,21.9,Ya,Perlu Renovasi,826.3
+PROP-0947,Depok,178,106,2,1,1,28,10.5,Tidak,Baru/Renovasi Total,1977.4
+PROP-0948,Tangerang Selatan,84,50,1,1,1,13,30.0,Ya,Baik,1057.7
+PROP-0949,Depok,92,116,2,2,1,18,15.3,Tidak,Baru/Renovasi Total,1541.3
+PROP-0950,Tangerang Selatan,277,339,7,6,2,19,9.1,Tidak,Baik,5877.6
+PROP-0951,Tangerang Selatan,83,69,2,1,1,15,11.2,Tidak,Baru/Renovasi Total,1449.8
+PROP-0952,Jakarta Selatan,148,155,4,3,1,22,24.4,Tidak,Baik,3993.1
+PROP-0953,Tangerang Selatan,138,130,3,2,1,26,21.0,Ya,Perlu Renovasi,2343.3
+PROP-0954,Jakarta Selatan,129,171,3,3,1,23,24.1,Tidak,Baik,3738.1
+PROP-0955,Depok,123,161,4,3,0,21,10.4,Tidak,Baru/Renovasi Total,2041.1
+PROP-0956,Depok,128,171,5,4,1,3,11.5,Tidak,Baru/Renovasi Total,2389.5
+PROP-0957,Depok,123,153,4,3,1,11,13.6,Ya,Baik,1965.5
+PROP-0958,Tangerang Selatan,108,138,3,3,1,17,7.3,Ya,Baik,2357.9
+PROP-0959,Tangerang Selatan,201,145,3,3,3,25,22.6,Ya,Baru/Renovasi Total,3393.9
+PROP-0960,Bandung,65,79,2,1,0,7,11.5,Tidak,Baru/Renovasi Total,1237.1
+PROP-0961,Depok,165,184,4,4,2,16,11.5,Tidak,Perlu Renovasi,2395.8
+PROP-0962,Bandung,153,202,4,3,1,24,9.7,Tidak,Baik,2970.4
+PROP-0963,Tangerang Selatan,145,146,4,4,1,30,15.3,Tidak,Baik,2363.4
+PROP-0964,Bekasi,172,106,2,2,2,23,25.0,Ya,Perlu Renovasi,1475.2
+PROP-0965,Jakarta Selatan,106,109,2,1,0,2,27.0,Tidak,Baru/Renovasi Total,2927.4
+PROP-0966,Bekasi,52,57,1,1,0,25,26.0,Ya,Baik,651.2
+PROP-0967,Bandung,107,78,2,1,1,3,20.4,Ya,Baik,1464.1
+PROP-0968,Bandung,74,64,2,2,0,9,10.1,Tidak,Baru/Renovasi Total,1147.7
+PROP-0969,Bandung,82,84,2,1,1,15,23.9,Ya,Perlu Renovasi,901.3
+PROP-0970,Tangerang Selatan,67,57,1,1,1,19,2.7,Ya,Baru/Renovasi Total,1127.1
+PROP-0971,Depok,91,77,1,1,1,1,25.8,Tidak,Baik,1043.1
+PROP-0972,Depok,87,57,2,1,1,11,25.3,Tidak,Baru/Renovasi Total,1010.5
+PROP-0973,Depok,45,59,1,1,0,15,21.9,Ya,Baik,488.2
+PROP-0974,Jakarta Selatan,145,167,4,4,0,26,4.5,Ya,Perlu Renovasi,4040.7
+PROP-0975,Bandung,267,147,4,3,2,9,31.9,Ya,Baik,3542.6
+PROP-0976,Bandung,140,163,3,2,0,4,24.6,Tidak,Baik,2265.1
+PROP-0977,Depok,101,115,3,2,1,28,23.9,Ya,Baik,1315.7
+PROP-0978,Tangerang Selatan,108,60,2,1,0,11,3.5,Ya,Baik,1959.9
+PROP-0979,Jakarta Selatan,93,79,1,1,1,2,13.7,Ya,Baik,2318.5
+PROP-0980,Bekasi,114,118,3,3,1,11,4.1,Ya,Baik,1718.7
+PROP-0981,Tangerang Selatan,108,99,1,1,1,26,12.5,Ya,Baik,1814.0
+PROP-0982,Bandung,79,93,2,1,1,0,18.9,Ya,Baru/Renovasi Total,1537.6
+PROP-0983,Bekasi,216,192,5,4,2,1,28.3,Ya,Baik,2861.7
+PROP-0984,Bekasi,61,41,1,1,1,10,10.1,Ya,Baru/Renovasi Total,564.5
+PROP-0985,Depok,147,196,6,6,0,11,20.5,Tidak,Perlu Renovasi,2291.9
+PROP-0986,Jakarta Selatan,106,79,2,2,2,6,6.5,Tidak,Baru/Renovasi Total,2648.3
+PROP-0987,Bandung,235,264,6,5,1,30,12.3,Ya,Baik,4106.4
+PROP-0988,Depok,126,84,3,2,0,0,30.4,Tidak,Baik,1331.1
+PROP-0989,Bandung,95,77,1,1,1,30,24.3,Tidak,Baik,815.7
+PROP-0990,Depok,100,90,2,1,1,27,18.1,Ya,Baik,1362.8
+PROP-0991,Bekasi,112,79,1,1,1,12,9.2,Ya,Baik,1244.8
+PROP-0992,Jakarta Selatan,70,64,2,1,0,12,13.1,Tidak,Perlu Renovasi,1823.4
+PROP-0993,Depok,81,55,1,1,2,1,6.3,Ya,Perlu Renovasi,1132.4
+PROP-0994,Bekasi,54,54,2,2,1,29,12.3,Tidak,Baik,389.4
+PROP-0995,Bekasi,76,82,2,2,1,9,6.1,Ya,Perlu Renovasi,989.4
+PROP-0996,Bekasi,114,68,2,1,1,22,25.8,Ya,Baik,1032.0
+PROP-0997,Tangerang Selatan,124,155,4,3,1,0,4.0,Tidak,Perlu Renovasi,2862.3
+PROP-0998,Bandung,50,36,1,1,0,6,7.3,Tidak,Perlu Renovasi,625.3
+PROP-0999,Bandung,104,76,2,2,1,12,22.6,Tidak,Baru/Renovasi Total,1538.1
+PROP-1000,Jakarta Selatan,138,149,3,2,1,23,29.0,Tidak,Baik,3437.9
